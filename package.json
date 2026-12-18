@@ -10,7 +10,8 @@
     "sync": "tsx scripts/sync-content.ts",
     "typecheck": "tsc --noEmit",
     "og": "tsx scripts/og-images.ts",
-    "prebuild": "tsx scripts/og-images.ts"
+    "prebuild": "tsx scripts/og-images.ts",
+    "postbuild": "tsx scripts/fix-windows-segments.ts"
   },
   "dependencies": {
     "next": "16.5.3",
