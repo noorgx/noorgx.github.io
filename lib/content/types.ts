@@ -39,7 +39,7 @@ export interface Diagram {
   src: string;
 }
 
-export type CheckedHow = 'ci' | 'local' | 'emulator' | 'sample';
+export type CheckedHow = 'ci' | 'local' | 'emulator' | 'sample' | 'real-work';
 
 export interface ProjectData {
   slug: string;
