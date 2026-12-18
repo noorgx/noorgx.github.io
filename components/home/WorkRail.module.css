@@ -3,6 +3,7 @@
 .rail {
   list-style: none;
   display: flex;
+  align-items: flex-start;
   gap: 20px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
