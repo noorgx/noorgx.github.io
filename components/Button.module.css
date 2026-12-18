@@ -1,0 +1,16 @@
+.btn {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1.5px solid transparent;
+  white-space: nowrap;
+}
+.dark { background: var(--ink); color: #fff; }
+.dark:hover { background: #333; }
+.line { border-color: var(--ink); }
+.line:hover { background: #fff; }
+.yellow { background: var(--yellow); color: var(--ink); }
+.ghost { border-color: #fff; color: #fff; }

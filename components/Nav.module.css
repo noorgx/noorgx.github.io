@@ -1,0 +1,16 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 0;
+  font-size: 15px;
+}
+.brand { font-weight: 700; font-size: 18px; }
+.links { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.links > a:not([class]):hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 640px) {
+  .nav { align-items: flex-start; }
+  .links { gap: 14px; font-size: 14px; }
+}
