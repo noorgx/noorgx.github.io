@@ -1,29 +1,33 @@
-.hero { position: relative; padding: clamp(36px, 7vw, 70px) 0 clamp(48px, 9vw, 90px); overflow: hidden; }
-.sun {
-  position: absolute;
-  right: calc(clamp(180px, 40vw, 560px) * -0.21);
-  top: -40px;
-  width: clamp(180px, 40vw, 560px);
-  height: clamp(180px, 40vw, 560px);
-  border-radius: 50%;
-  background: var(--yellow);
-}
-.h1 {
+.hero {
   position: relative;
-  font-size: clamp(40px, 8.4vw, 92px);
-  line-height: 0.98;
-  letter-spacing: -0.033em;
-  font-weight: 600;
-  max-width: 10.5em;
-  overflow-wrap: break-word;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 16px;
+  padding-top: 24px;
 }
-.intro { position: relative; display: flex; align-items: center; gap: 24px; margin: 30px 0; max-width: 700px; }
-.portrait { flex: none; width: 144px; height: 144px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid var(--ink); }
-.intro p { font-size: clamp(17px, 2.2vw, 20px); line-height: 1.5; color: #333; }
-.ctas { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
-.stat { font-size: 13px; color: var(--soft); }
+.text { padding-bottom: 40px; }
+.h1 { font-size: clamp(32px, 4.4vw, 46px); line-height: 1.12; font-weight: 600; letter-spacing: -0.02em; }
+.intro { display: flex; gap: 18px; align-items: flex-start; margin-top: 22px; font-size: 18px; line-height: 1.5; }
+.portrait {
+  flex: none;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border: 3px solid #fff;
+  background: #fff;
+}
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.stat { margin-top: 14px; font-size: 14px; font-weight: 600; color: #1f3d58; }
+.artBox { min-width: 0; margin-right: -48px; margin-top: -24px; }
+.art { width: 100%; }
 
-@media (max-width: 560px) {
-  .portrait { width: 96px; height: 96px; }
-  .intro { gap: 16px; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .text { padding-bottom: 0; }
+  .artBox { margin: 0 auto; max-width: 560px; }
+  .intro { font-size: 17px; }
 }

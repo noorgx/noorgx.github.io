@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const W = 1600, H = 1000;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+renderer.setClearColor(0x000000, 0);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.9;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.45;
+
+const camera = new THREE.PerspectiveCamera(28, W / H, 0.1, 100);
+camera.position.set(0, 4.4, 14.5);
+camera.lookAt(0, 1.6, 0.4);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0xbfd9ff, 0.9));
+const sun = new THREE.DirectionalLight(0xffffff, 2.0);
+sun.position.set(6, 12, 9);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+sun.shadow.radius = 6;
+Object.assign(sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -4, near: 1, far: 40 });
+scene.add(sun);
+
+const clay = (color, rough = 0.5) =>
+  new THREE.MeshPhysicalMaterial({ color, roughness: rough, metalness: 0, clearcoat: 0.2, clearcoatRoughness: 0.5 });
+const add = (geo, mat, pos, rot = [0, 0, 0], parent = scene) => {
+  const m = new THREE.Mesh(geo, mat);
+  m.position.set(...pos);
+  m.rotation.set(...rot);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  parent.add(m);
+  return m;
+};
+
+// Shadow catcher.
+const ground = new THREE.Mesh(new THREE.CircleGeometry(8, 64), new THREE.ShadowMaterial({ opacity: 0.12 }));
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+// Clay base the objects stand on; the middle stays free for an avatar.
+// (no base: objects stand on a soft shadow)
+
+// Server stack, left.
+const servers = new THREE.Group();
+servers.position.set(-3.3, 0, -0.2);
+servers.rotation.y = 0.45;
+scene.add(servers);
+for (let i = 0; i < 3; i++) {
+  add(new RoundedBoxGeometry(1.9, 0.62, 1.3, 6, 0.14), clay('#eef1f7'), [0, 0.34 + i * 0.7, 0], [0, 0, 0], servers);
+  add(new THREE.SphereGeometry(0.075, 24, 16), new THREE.MeshStandardMaterial({ color: '#33d17a', emissive: '#1fbf63', emissiveIntensity: 0.8 }), [0.62, 0.36 + i * 0.7, 0.66], [0, 0, 0], servers);
+  add(new THREE.SphereGeometry(0.075, 24, 16), new THREE.MeshStandardMaterial({ color: '#4b55e6', emissive: '#3b45d6', emissiveIntensity: 0.6 }), [0.38, 0.36 + i * 0.7, 0.66], [0, 0, 0], servers);
+  for (let s = 0; s < 4; s++) add(new RoundedBoxGeometry(0.75, 0.06, 0.02, 2, 0.02), clay('#c9d1df'), [-0.35, 0.24 + i * 0.7 + s * 0.08, 0.66], [0, 0, 0], servers);
+}
+
+// Database, front left.
+const db = new THREE.Group();
+db.position.set(-1.7, 0, 1.9);
+scene.add(db);
+for (let i = 0; i < 3; i++) add(new THREE.CylinderGeometry(0.62, 0.62, 0.36, 48), clay(i % 2 ? '#ffd166' : '#ffc23d'), [0, 0.2 + i * 0.4, 0], [0, 0, 0], db);
+
+// Phone, right.
+const phone = new THREE.Group();
+phone.position.set(3.4, 0, 0.0);
+phone.rotation.set(0, -0.55, 0);
+scene.add(phone);
+add(new RoundedBoxGeometry(1.05, 2.0, 0.16, 8, 0.14), clay('#2a2f3d', 0.35), [0, 1.0, 0], [-0.08, 0, 0], phone);
+add(new RoundedBoxGeometry(0.88, 1.7, 0.02, 4, 0.08), new THREE.MeshStandardMaterial({ color: '#7fd8ff', emissive: '#3fb6f0', emissiveIntensity: 0.35, roughness: 0.3 }), [0, 1.02, 0.09], [-0.08, 0, 0], phone);
+for (let i = 0; i < 3; i++) add(new RoundedBoxGeometry(0.6 - i * 0.12, 0.12, 0.02, 2, 0.05), clay('#ffffff'), [-0.05, 1.45 - i * 0.28, 0.11], [-0.08, 0, 0], phone);
+
+// Padlock, front right.
+const lock = new THREE.Group();
+lock.position.set(1.9, 0, 2.0);
+lock.rotation.y = -0.3;
+scene.add(lock);
+add(new RoundedBoxGeometry(1.0, 0.8, 0.5, 6, 0.12), clay('#ff9f43'), [0, 0.42, 0], [0, 0, 0], lock);
+add(new THREE.TorusGeometry(0.32, 0.08, 20, 48, Math.PI), clay('#cfd6e3', 0.3), [0, 0.82, 0], [0, 0, 0], lock);
+add(new THREE.CylinderGeometry(0.08, 0.08, 0.2, 20), clay('#cfd6e3', 0.3), [-0.32, 0.86, 0], [0, 0, 0], lock);
+add(new THREE.CylinderGeometry(0.08, 0.08, 0.2, 20), clay('#cfd6e3', 0.3), [0.32, 0.86, 0], [0, 0, 0], lock);
+add(new THREE.CylinderGeometry(0.09, 0.06, 0.04, 20), clay('#7a4a12'), [0, 0.45, 0.26], [Math.PI / 2, 0, 0], lock);
+
+// Cloud, floating right.
+const cloud = new THREE.Group();
+cloud.position.set(3.4, 3.9, -1.4);
+scene.add(cloud);
+for (const [x, y, z, r] of [[0, 0, 0, 0.75], [0.8, -0.1, 0, 0.6], [-0.8, -0.15, 0, 0.55], [0.35, 0.45, 0, 0.55], [-0.35, 0.35, 0.1, 0.5]])
+  add(new THREE.SphereGeometry(r, 40, 28), clay('#f7f9ff', 0.6), [x, y, z], [0, 0, 0], cloud);
+
+// Chat bubbles, floating left.
+const bubble = (pos, color, s) => {
+  const g = new THREE.Group();
+  g.position.set(...pos);
+  g.scale.setScalar(s);
+  scene.add(g);
+  add(new RoundedBoxGeometry(1.5, 0.95, 0.35, 8, 0.3), clay(color), [0, 0, 0], [0, 0, 0], g);
+  add(new THREE.ConeGeometry(0.18, 0.35, 16), clay(color), [-0.45, -0.55, 0], [0, 0, Math.PI * 0.85], g);
+  for (let i = 0; i < 3; i++) add(new THREE.SphereGeometry(0.1, 16, 12), clay('#ffffff'), [-0.35 + i * 0.35, 0, 0.18], [0, 0, 0], g);
+};
+bubble([-3.6, 3.5, -0.9], '#5ad1a2', 1.0);
+bubble([-2.3, 4.6, -1.5], '#ff8fc0', 0.75);
+
+// Small gear, front center left, to balance.
+const gear = new THREE.Group();
+gear.position.set(-0.35, 0.22, 2.75);
+gear.rotation.set(-Math.PI / 2, 0, 0.3);
+scene.add(gear);
+add(new THREE.CylinderGeometry(0.55, 0.55, 0.3, 40), clay('#8b5cf6'), [0, 0, 0], [Math.PI / 2, 0, 0], gear);
+for (let i = 0; i < 8; i++) {
+  const a = (i / 8) * Math.PI * 2;
+  add(new RoundedBoxGeometry(0.28, 0.3, 0.3, 2, 0.05), clay('#8b5cf6'), [Math.cos(a) * 0.62, Math.sin(a) * 0.62, 0], [0, 0, a], gear);
+}
+add(new THREE.CylinderGeometry(0.2, 0.2, 0.34, 24), clay('#efe7ff'), [0, 0, 0], [Math.PI / 2, 0, 0], gear);
+
+
+renderer.render(scene, camera);
+window.rendered = true;
+</script>
+</body>
+</html>

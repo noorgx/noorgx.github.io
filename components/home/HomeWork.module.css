@@ -1,0 +1,17 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  gap: 48px 72px;
+  padding-top: 40px;
+}
+.main { min-width: 0; }
+.head { margin-bottom: 32px; }
+.list { max-width: 640px; }
+.open { display: inline-block; margin-bottom: 24px; }
+.side { min-width: 0; padding-top: 96px; }
+.block { margin-bottom: 56px; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .side { padding-top: 0; order: -1; }
+}
