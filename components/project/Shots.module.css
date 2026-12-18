@@ -1,7 +1,6 @@
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 14px; }
+.list { display: grid; gap: 36px; }
 .fig { min-width: 0; }
 .link { display: block; }
-.fig img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; border: 1px solid var(--line); background: #fff; }
-.link:hover img { border-color: var(--ink); }
-.fig figcaption { font-size: 13px; color: var(--soft); line-height: 1.4; margin-top: 8px; }
-@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+.fig img { width: 100%; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+.link:hover img { border-color: var(--blue); }
+.fig figcaption { font-size: 15px; color: var(--soft); line-height: 1.4; margin-top: 10px; text-align: center; }

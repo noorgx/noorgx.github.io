@@ -4,7 +4,7 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import type { Diagram } from "@/lib/content/types";
 import styles from "./DiagramTabs.module.css";
 
-/** WAI-ARIA tabs: one tab per diagram that exists, arrow keys and click switch. */
+/** WAI-ARIA tabs: one tab per diagram that exists, arrow keys and click switch. A single diagram shows without tabs. */
 export function DiagramTabs({ diagrams, name }: { diagrams: Diagram[]; name: string }) {
   const [active, setActive] = useState(0);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -29,6 +29,22 @@ export function DiagramTabs({ diagrams, name }: { diagrams: Diagram[]; name: str
   };
 
   const current = diagrams[active];
+  const image = (
+    <a href={current.src} target="_blank" rel="noopener" className={styles.link}>
+      <img src={current.src} alt={`${current.title} diagram`} className={styles.img} />
+    </a>
+  );
+
+  // One diagram needs no tab bar: show it with its title.
+  if (diagrams.length === 1) {
+    return (
+      <figure className={styles.single}>
+        {image}
+        <figcaption>{current.title}</figcaption>
+      </figure>
+    );
+  }
+
   return (
     <div>
       <div role="tablist" aria-label={`${name} architecture diagrams`} className={styles.tabs}>
@@ -51,9 +67,7 @@ export function DiagramTabs({ diagrams, name }: { diagrams: Diagram[]; name: str
         ))}
       </div>
       <div role="tabpanel" id="diagram-panel" aria-labelledby={`diagram-tab-${current.slot}`} className={styles.panel}>
-        <a href={current.src} target="_blank" rel="noopener" className={styles.link}>
-          <img src={current.src} alt={`${current.title} diagram`} className={styles.img} />
-        </a>
+        {image}
       </div>
     </div>
   );

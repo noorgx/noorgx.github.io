@@ -1,6 +1,8 @@
 import { SITE } from "@/lib/site";
 import { pageMeta, ogImage } from "@/lib/seo";
 import { Button } from "@/components/Button";
+import { Sky } from "@/components/Sky";
+import article from "@/components/article.module.css";
 import styles from "./page.module.css";
 
 export const metadata = pageMeta({
@@ -21,30 +23,29 @@ const WHAT = [
 
 export default function About() {
   return (
-    <div className="wrap">
-      <section className={styles.top}>
+    <>
+      <Sky />
+      <header className={`wrap ${article.top}`}>
+        <div className="label">About</div>
+        <h1 className={article.h1}>Noor</h1>
+      </header>
+      <article className={article.column}>
         <img src="/static/portrait.webp" alt="Noor" width={240} height={320} className={styles.photo} />
-        <div>
-          <div className="label">About</div>
-          <h1 className={styles.h1}>Noor</h1>
-          <p className={styles.lead}>
-            I'm Noor. I've been building production software for 8 years, for 4 companies, including PKF (KSA) and
-            Boyds (US, UK, IE), and for 2 startups. Since 2025 I've been CTO at Jigsol.ai, where I built JigsolOS: payroll,
-            rotas, timesheets, pay and bill and invoicing for UK businesses.
-          </p>
-          <p className={styles.lead}>
-            I built every project on this site myself, and the code for each one is on GitHub.
-          </p>
-          <div className={styles.ctas}>
-            <Button href={SITE.upworkUrl}>Hire me on Upwork</Button>
-            <Button href={SITE.githubUrl} variant="line">GitHub</Button>
-          </div>
-          <p className={styles.small}>{SITE.upworkStat} · Arabic, English, German</p>
+        <p>
+          I'm Noor. I've been building production software for 8 years, for 4 companies, including PKF (KSA) and
+          Boyds (US, UK, IE), and for 2 startups. Since 2025 I've been CTO at Jigsol.ai, where I built JigsolOS: payroll,
+          rotas, timesheets, pay and bill and invoicing for UK businesses.
+        </p>
+        <p>
+          I built every project on this site myself, and the code for each one is on GitHub.
+        </p>
+        <div className={styles.ctas}>
+          <Button href={SITE.upworkUrl}>Hire me on Upwork</Button>
+          <Button href={SITE.githubUrl} variant="line">GitHub</Button>
         </div>
-      </section>
+        <p className={styles.small}>{SITE.upworkStat} · Arabic, English, German</p>
 
-      <section className={styles.what}>
-        <h2 className={styles.h2}>What I build</h2>
+        <h2>What I build</h2>
         <dl className={styles.list}>
           {WHAT.map(([t, d]) => (
             <div key={t}>
@@ -53,16 +54,14 @@ export default function About() {
             </div>
           ))}
         </dl>
-      </section>
 
-      <section className={styles.how}>
-        <h2 className={styles.h2}>How I work</h2>
-        <p className={styles.lead}>
+        <h2>How I work</h2>
+        <p>
           We agree the scope and milestones first. I send you an update every day, and I document the code and the
           infrastructure so your team can run it after I hand it over. Send me your project or a short description of the
           problem, and I'll reply with a plan and an estimate.
         </p>
-      </section>
-    </div>
+      </article>
+    </>
   );
 }
