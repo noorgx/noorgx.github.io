@@ -12,4 +12,4 @@ show:
   - "Integration (Postgres, pg-boss, stripe-mock, fake Airtable and Notion)"
   - "Cold report, 5,000 time entries"
 strong: true
-draft: true
+draft: false

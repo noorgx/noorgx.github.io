@@ -12,4 +12,4 @@ show:
   - "Upload to result, 8 at a time"
   - "Throughput"
 strong: true
-draft: true
+draft: false

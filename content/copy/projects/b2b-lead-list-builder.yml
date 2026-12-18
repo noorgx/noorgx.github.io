@@ -12,7 +12,7 @@ show:
   - "Crawl, 300 fake sites, 4 pages each"
   - "Tests"
 strong: true
-draft: true
+draft: false
 stack:
   - "Splink"
   - "DuckDB"

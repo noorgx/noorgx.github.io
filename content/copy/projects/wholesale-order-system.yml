@@ -11,4 +11,4 @@ show:
   - "Order rush on one SKU (POST /orders)"
   - "Catalog with tier prices (GET /products)"
 strong: true
-draft: true
+draft: false

@@ -12,7 +12,7 @@ show:
   - "LoRA fine-tune (AG News, 4 classes)"
   - "Zero-shot prompting, Qwen2.5-0.5B, same 400 examples"
 strong: true
-draft: true
+draft: false
 stack:
   - "Feast"
   - "Prefect"

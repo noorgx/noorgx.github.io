@@ -12,4 +12,4 @@ show:
   - "Schemathesis"
   - "Defects found"
 strong: false
-draft: true
+draft: false

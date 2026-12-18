@@ -11,7 +11,7 @@ show:
   - "Drivers that load covers (1 fix / 10 s each)"
   - "Server cold start"
 strong: false
-draft: true
+draft: false
 stack:
   - "Kotlin"
   - "Ktor"

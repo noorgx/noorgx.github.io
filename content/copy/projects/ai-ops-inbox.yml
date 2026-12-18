@@ -12,4 +12,4 @@ show:
   - "Routing decision vs ground truth"
   - "Scanned invoices read correctly (OCR)"
 strong: true
-draft: true
+draft: false

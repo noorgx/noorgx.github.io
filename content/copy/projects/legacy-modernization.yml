@@ -12,7 +12,7 @@ show:
   - "At 1,500 reads/s"
   - "CDC freshness: admin price change to visible in the new service"
 strong: true
-draft: true
+draft: false
 stack:
   - "YARP gateway"
   - "Rust"

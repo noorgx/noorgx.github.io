@@ -12,7 +12,7 @@ show:
   - "Non-English questions answered"
   - "Off-topic handed to a person"
 strong: true
-draft: true
+draft: false
 stack:
   - "Postgres full-text search"
   - "Ollama"

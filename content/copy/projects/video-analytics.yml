@@ -12,7 +12,7 @@ show:
   - "Capacity, one RTX 5060 Ti"
   - "Tracking on 3 held-out MOT16 sequences (ByteTrack)"
 strong: true
-draft: true
+draft: false
 stack:
   - "Rust"
   - "ONNX Runtime"

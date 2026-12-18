@@ -12,7 +12,7 @@ show:
   - "Rolling deploy under 100 req/s (3 hosts, real package swap)"
   - "Bad release (broken DB config) under load"
 strong: true
-draft: true
+draft: false
 stack:
   - "Ansible"
   - "Rust"

@@ -10,7 +10,7 @@ show:
   - "Servers"
   - "Environments"
 strong: true
-draft: true
+draft: false
 facts:
   - "Platform: 71 servers, 3 environments (prod, staging mirror, testing), PostgreSQL HA, autoscaling, full observability"
   - "Built-in AI assistant (Jigsol AI)"

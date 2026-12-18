@@ -12,4 +12,4 @@ show:
   - "Worker failure"
   - "End-to-end checks"
 strong: true
-draft: true
+draft: false

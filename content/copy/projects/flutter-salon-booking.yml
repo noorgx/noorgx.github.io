@@ -11,4 +11,4 @@ show:
   - "Database tests (pgTAP)"
   - "Edge Function tests"
 strong: false
-draft: true
+draft: false

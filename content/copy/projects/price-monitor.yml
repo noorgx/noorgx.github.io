@@ -12,4 +12,4 @@ show:
   - "Rust fetcher, 1 replica, 128 concurrent"
   - "Scrapy, 1 process, 128 concurrent, same parsing and database write"
 strong: true
-draft: true
+draft: false

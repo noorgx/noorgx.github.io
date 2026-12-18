@@ -29,8 +29,8 @@ export default function About() {
           <h1 className={styles.h1}>Noor</h1>
           <p className={styles.lead}>
             {SITE.role} since 2025, where I built JigsolOS: payroll, rotas, timesheets, pay and bill and invoicing for UK
-            businesses. Before that, 4+ years building production systems for 4 companies and 2 startups, including PKF (KSA)
-            and Boyds (US, UK, IE).
+            businesses. Before that, 4+ years building production systems for 4 companies, including PKF (KSA) and Boyds
+            (US, UK, IE), and for 2 startups.
           </p>
           <p className={styles.lead}>
             Every project on this site runs, has public code, 9 architecture diagrams and measured results. Showcase projects

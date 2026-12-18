@@ -9,6 +9,7 @@ function normalize(s: string): string {
     .toLowerCase()
     .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/\*\*|__|`/g, '')
+    .replace(/~\s*(?=\d)/g, '')
     .replace(/(\d),(?=\d{3}(?!\d))/g, '$1')
     .replace(/→|->|⇒/g, ' to ')
     .replace(new RegExp(`(\\d)\\s+(${UNITS})(?![a-z])`, 'g'), '$1$2')

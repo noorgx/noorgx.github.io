@@ -12,7 +12,7 @@ show:
   - "Dead letters"
   - "End to end"
 strong: true
-draft: true
+draft: false
 stack:
   - "Temporal"
   - "Redis"

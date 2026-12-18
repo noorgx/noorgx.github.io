@@ -12,4 +12,4 @@ show:
   - "Search, 20 questions (13 phrased without the message's words)"
   - "Websocket load: 5,000 sockets, 50 channels, 49 messages/s"
 strong: true
-draft: true
+draft: false

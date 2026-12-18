@@ -12,7 +12,7 @@ show:
   - "Collector, k6 300 req/s x 60 s, 5 events each"
   - "Local worker drain"
 strong: true
-draft: true
+draft: false
 stack:
   - "dbt"
   - "Python"

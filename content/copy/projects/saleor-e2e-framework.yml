@@ -12,7 +12,7 @@ show:
   - "Burn-in x5, no retries, after fix"
   - "CI burn-in x5, no retries"
 strong: false
-draft: true
+draft: false
 stack:
   - "Playwright"
   - "Cypress"

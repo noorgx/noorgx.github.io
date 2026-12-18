@@ -12,7 +12,7 @@ show:
   - "GitHub / Jira MCP"
   - "Evals"
 strong: false
-draft: true
+draft: false
 stack:
   - "TypeScript"
   - "Rust"

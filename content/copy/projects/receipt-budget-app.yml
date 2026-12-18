@@ -9,7 +9,7 @@ keyNumber:
 show:
   - "Upload a 300 KB photo (POST /v1/receipts)"
 strong: false
-draft: true
+draft: false
 stack:
   - "Expo"
   - "React Native"

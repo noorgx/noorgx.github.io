@@ -44,4 +44,9 @@ describe('numberAppearsIn', () => {
   it('fails when the order is reversed', () => {
     expect(numberAppearsIn('5 → 19', '19 to 5 failing')).toBe(false);
   });
+
+  it('ignores a "~" (about) sign before a number, but not a different number', () => {
+    expect(numberAppearsIn('420 to 840 req/s', '| Capacity | ~420 -> ~840 req/s |')).toBe(true);
+    expect(numberAppearsIn('421 to 840 req/s', '| Capacity | ~420 -> ~840 req/s |')).toBe(false);
+  });
 });
