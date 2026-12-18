@@ -38,7 +38,7 @@ const readYaml = (path: string, what: string): unknown => {
 const copyPath = (root: string, ...parts: string[]) => join(root, 'content', 'copy', ...parts);
 
 /** All text a number in this project's copy may come from. */
-function sourceText(d: ProjectData, facts: string[] = []): string {
+function sourceText(d: Pick<ProjectData, 'title' | 'stack' | 'findings' | 'results'>, facts: string[] = []): string {
   return [d.title, ...d.stack, ...d.findings, ...d.results.map((r) => r.source), ...facts].join('\n');
 }
 

@@ -6,8 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "test:unit": "vitest run",
-    "sync": "tsx scripts/sync-content.ts"
+    "test:unit": "tsc --noEmit && vitest run",
+    "sync": "tsx scripts/sync-content.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.5.3",
