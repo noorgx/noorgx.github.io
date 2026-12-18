@@ -1,0 +1,19 @@
+slug: workflow-automation
+title: "Workflow automation"
+intro: "Back-office work moved off people's desks: onboarding, invoices, inboxes and portals.\nA small agency's back office took 283 requests a second with 0 errors. An n8n platform handled 139 leads a second."
+skills:
+  - "n8n"
+  - "Airtable"
+  - "Notion API"
+  - "Stripe invoicing"
+  - "Google Apps Script"
+  - "Playwright bots"
+  - "Queue workers"
+  - "Slack approvals"
+  - "Retries and dead letters"
+photo:
+  url: "https://unsplash.com/photos/industrial-conveyor-belt-machine-with-metal-parts-E_B09LIHS9Q"
+  credit: "Zero Vo"
+  creditUrl: "https://unsplash.com/@z3ro"
+  alt: "An industrial conveyor belt machine moving metal parts"
+draft: true

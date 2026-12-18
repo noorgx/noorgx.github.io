@@ -1,0 +1,19 @@
+slug: full-stack
+title: "Full-stack"
+intro: "Complete products, from sign-up and billing to the database rules underneath.\nA booking app took 100 simultaneous requests for one slot: 1 booked, 99 rejected. A team app held 10,000 sockets."
+skills:
+  - "Next.js"
+  - "Supabase"
+  - "Postgres"
+  - "Laravel"
+  - "Stripe Billing"
+  - "WebSockets"
+  - "pgvector"
+  - "Playwright tests"
+  - "TypeScript"
+photo:
+  url: "https://unsplash.com/photos/a-computer-screen-with-a-bunch-of-code-on-it-ieic5Tq8YMk"
+  credit: "Chris Ried"
+  creditUrl: "https://unsplash.com/@cdr6934"
+  alt: "Python source code on a computer screen"
+draft: true

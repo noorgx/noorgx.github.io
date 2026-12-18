@@ -1,0 +1,20 @@
+slug: machine-learning
+title: "Machine learning"
+intro: "Models that are measured, served and watched, not left in a notebook.\nA defect model reached 0.999 AUROC from 5 good images. One GPU ran 193 frames a second of video analytics."
+skills:
+  - "PyTorch"
+  - "Anomalib"
+  - "YOLO"
+  - "ONNX Runtime"
+  - "XGBoost"
+  - "LightGBM"
+  - "MLflow"
+  - "LoRA fine-tuning"
+  - "Drift monitoring"
+  - "SHAP"
+photo:
+  url: "https://unsplash.com/photos/a-close-up-of-a-computer-chip-on-a-printed-circuit-board-tTurhPw9bwQ"
+  credit: "Bermix Studio"
+  creditUrl: "https://unsplash.com/@bermixstudio"
+  alt: "A computer chip on a green printed circuit board"
+draft: true

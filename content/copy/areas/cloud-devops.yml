@@ -1,0 +1,20 @@
+slug: cloud-devops
+title: "Cloud & DevOps"
+intro: "Cloud platforms, pipelines and fleets that keep running when parts fail.\nA fleet lost a region and lost 0 of 799 writes. An internal platform goes from commit to 3 running replicas in 15 s."
+skills:
+  - "Terraform"
+  - "Azure"
+  - "AWS Lambda"
+  - "GCP and BigQuery"
+  - "ArgoCD"
+  - "EKS"
+  - "Ansible"
+  - "Prometheus and Grafana"
+  - "Disaster recovery"
+  - "Backstage"
+photo:
+  url: "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0"
+  credit: "Kevin Ache"
+  creditUrl: "https://unsplash.com/@kevinache"
+  alt: "Server racks full of cabling in a server room"
+draft: true

@@ -1,0 +1,19 @@
+slug: architecture
+title: "Architecture"
+intro: "Designs for systems that have to hold: exactly-once, tenant isolation, zero-downtime moves.\nA hub settled 5,000 payments exactly once. A legacy cutover served 54,001 reads with 0 failed."
+skills:
+  - "Exactly-once processing"
+  - "Temporal workflows"
+  - "Outbox pattern"
+  - "Row-level security"
+  - "Strangler fig migration"
+  - "CQRS"
+  - "Idempotency"
+  - "Dead-letter queues"
+  - "Rust services"
+photo:
+  url: "https://unsplash.com/photos/a-close-up-of-a-metal-structure-vfoEyqKDTWw"
+  credit: "Martin Tampubolon"
+  creditUrl: "https://unsplash.com/@martintampubolon"
+  alt: "Steel roof beams seen from below against the sky"
+draft: true

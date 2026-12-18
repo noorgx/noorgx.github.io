@@ -1,0 +1,20 @@
+slug: qa-testing
+title: "QA & testing"
+intro: "Test suites that catch real bugs and say why they failed.\n18 of 18 browser tests pass on 3 browsers. A load test found the bottleneck and doubled capacity from about 420 to about 840 req/s."
+skills:
+  - "Playwright"
+  - "Cypress"
+  - "Pact"
+  - "k6"
+  - "Schemathesis"
+  - "REST Assured"
+  - "Appium"
+  - "Selenium Grid"
+  - "Locust"
+  - "Flaky-test detection"
+photo:
+  url: "https://unsplash.com/photos/a-group-of-cell-phones-sitting-on-top-of-a-table-NvM9V3mLrKs"
+  credit: "kuaileqie RE"
+  creditUrl: "https://unsplash.com/@kuaileqie"
+  alt: "A group of smartphones lying on a table"
+draft: true

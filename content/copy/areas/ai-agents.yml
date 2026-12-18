@@ -1,0 +1,19 @@
+slug: ai-agents
+title: "AI agents"
+intro: "Agents that answer customers, take calls and research leads, with a person kept in the loop.\nVoice receptionist: 8 of 8 simulated calls pass. Support assistant: 95.3% of in-scope questions answered."
+skills:
+  - "RAG"
+  - "Hybrid search"
+  - "Voice agents"
+  - "LiveKit"
+  - "LangGraph"
+  - "DSPy prompt tuning"
+  - "Human approval"
+  - "MCP servers"
+  - "Evals"
+photo:
+  url: "https://unsplash.com/photos/black-ip-desk-phone-on-black-wooden-table-Dkn8-zPIbwo"
+  credit: "Julian Hochgesang"
+  creditUrl: "https://unsplash.com/@julianhochgesang"
+  alt: "A black desk phone on a dark wooden desk in an office"
+draft: true

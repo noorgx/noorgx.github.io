@@ -1,0 +1,19 @@
+slug: apis-payments
+title: "APIs & payments"
+intro: "APIs and payments that never charge twice and never lose an order.\nA billing engine ran 3,413 invoices with 0 billed twice. A channel sync took 120 orders at once with 0 oversold."
+skills:
+  - "Stripe"
+  - "Stripe Connect"
+  - "PayPal and Paddle"
+  - "OpenAPI"
+  - "OAuth2"
+  - "Webhooks"
+  - "Idempotency keys"
+  - "Rate limits"
+  - "Ledgers"
+photo:
+  url: "https://unsplash.com/photos/payment-terminal-with-white-receipt-xkArbdUcUeE"
+  credit: "Towfiqu barbhuiya"
+  creditUrl: "https://unsplash.com/@towfiqu999999"
+  alt: "A card payment terminal printing a white receipt on an orange background"
+draft: true

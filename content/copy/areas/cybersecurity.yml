@@ -1,0 +1,19 @@
+slug: cybersecurity
+title: "Cybersecurity"
+intro: "Security you can measure: scans, detections and policies with before and after numbers.\nA cloud posture scan went from 19 failing checks to 5. A SOC pipeline detected 7 of 7 attack techniques."
+skills:
+  - "CIS benchmarks"
+  - "Pentesting"
+  - "DefectDojo"
+  - "SIEM and SOAR"
+  - "MITRE ATT&CK"
+  - "Zero trust"
+  - "SSO and MFA"
+  - "Auto-remediation"
+  - "Rust tooling"
+photo:
+  url: "https://unsplash.com/photos/a-golden-padlock-sitting-on-top-of-a-keyboard-FnA5pAzqhMM"
+  credit: "Towfiqu barbhuiya"
+  creditUrl: "https://unsplash.com/@towfiqu999999"
+  alt: "A golden padlock on a computer keyboard next to bank cards"
+draft: true

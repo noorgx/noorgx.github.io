@@ -1,0 +1,20 @@
+slug: data-engineering
+title: "Data engineering"
+intro: "Pipelines from raw tables to reports people trust, with tests on every step.\nA lakehouse took 313,132,335 trip rows through bronze exactly once. Attribution on 4.1 M events runs in 27.8 s."
+skills:
+  - "dbt"
+  - "Delta Lake"
+  - "Spark"
+  - "Microsoft Fabric"
+  - "Power BI"
+  - "Dagster"
+  - "Polars"
+  - "Kafka"
+  - "Snowflake"
+  - "Data quality tests"
+photo:
+  url: "https://unsplash.com/photos/server-room-aisle-with-metal-equipment-racks-lVZjvw-u9V8"
+  credit: "İsmail Enes Ayhan"
+  creditUrl: "https://unsplash.com/@ismailenesayhan"
+  alt: "A long aisle between metal equipment racks in a server room"
+draft: true

@@ -1,0 +1,20 @@
+slug: shopify-ecommerce
+title: "Shopify & ecommerce"
+intro: "Shops that sell and ship: themes, apps, migrations and the warehouse behind them.\nA Magento store moved to Shopify and BigCommerce, and 302 of 302 order totals matched to the cent."
+skills:
+  - "Shopify themes"
+  - "Liquid"
+  - "Shopify Functions"
+  - "Rust"
+  - "WooCommerce"
+  - "Magento migration"
+  - "BigCommerce"
+  - "GA4"
+  - "Rate shopping"
+  - "Odoo"
+photo:
+  url: "https://unsplash.com/photos/a-store-front-at-day-tZ-l0srKKow"
+  credit: "Liz Brenden"
+  creditUrl: "https://unsplash.com/@lizbrenden"
+  alt: "A shop front with a neon sign in the window"
+draft: true

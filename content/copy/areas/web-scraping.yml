@@ -1,0 +1,20 @@
+slug: web-scraping
+title: "Web scraping"
+intro: "Data collection that respects its sources and survives layout changes.\nA crawler watches 50,000 products, and 174 of 174 sampled price changes matched the shop. A template scraper costs $0.0096 per 1,000 pages."
+skills:
+  - "Scrapy"
+  - "Rust crawlers"
+  - "Playwright"
+  - "Splink record matching"
+  - "Airflow"
+  - "dbt"
+  - "Change alerts"
+  - "Webhooks"
+  - "Open data"
+  - "robots.txt"
+photo:
+  url: "https://unsplash.com/photos/shelves-filled-with-labeled-boxes-DsbQdmF2Jzg"
+  credit: "T. Selin Erkan"
+  creditUrl: "https://unsplash.com/@cesttse"
+  alt: "Shelves filled with labeled archive boxes"
+draft: true
