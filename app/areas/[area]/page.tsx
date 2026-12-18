@@ -1,3 +1,4 @@
+import { pageMeta, ogImage } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -19,7 +20,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { area } = await params;
   const a = loadArea(area as Area);
-  return { title: a.title, description: a.intro.split("\n")[0] };
+  return pageMeta({ title: a.title, description: a.intro.split("\n")[0], path: `/areas/${area}/`, image: ogImage(`area-${area}`) });
 }
 
 export default async function AreaPage({ params }: Props) {

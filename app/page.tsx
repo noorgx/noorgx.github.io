@@ -5,6 +5,25 @@ import { Proof } from "@/components/home/Proof";
 import { AreasBand } from "@/components/home/AreasBand";
 import { WorkRail } from "@/components/home/WorkRail";
 import { JigsolBlock } from "@/components/home/JigsolBlock";
+import { pageMeta, ogImage } from "@/lib/seo";
+import { SITE } from "@/lib/site";
+
+export const metadata = pageMeta({
+  description: "CTO at Jigsol.ai. 52 working systems across 13 areas: AI agents, cloud, security, data, integrations and more, each with public code and measured results.",
+  path: "/",
+  image: ogImage("home"),
+});
+
+const PERSON = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: SITE.person,
+  url: SITE.url,
+  image: `${SITE.url}/static/portrait.webp`,
+  jobTitle: "CTO",
+  worksFor: { "@type": "Organization", name: "Jigsol.ai", url: "https://jigsol.ai" },
+  sameAs: [SITE.upworkUrl, SITE.githubUrl],
+};
 
 // Which of the JigsolOS facts the home block shows, in order: platform,
 // integrations, team process, AI assistant.
@@ -43,6 +62,7 @@ export default function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON) }} />
       <Hero />
       <Proof items={proof} />
       <AreasBand areas={areas} total={total} />

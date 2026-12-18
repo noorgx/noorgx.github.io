@@ -1,0 +1,18 @@
+.top { display: grid; grid-template-columns: 240px 1fr; gap: 48px; padding: 40px 0 56px; align-items: start; }
+.photo { width: 240px; height: 320px; object-fit: cover; border-radius: 12px; background: #fff; }
+.h1 { font-size: clamp(48px, 8vw, 88px); line-height: 1; letter-spacing: -0.04em; font-weight: 600; margin: 10px 0 20px; }
+.h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.03em; font-weight: 600; margin-bottom: 20px; }
+.lead { font-size: 18px; line-height: 1.55; color: #333; max-width: 680px; margin-bottom: 14px; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 12px; }
+.small { font-size: 13px; color: var(--soft); }
+.what, .how { border-top: 1.5px solid var(--ink); padding: 40px 0; }
+.list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
+.list > div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.list dt { font-weight: 600; margin-bottom: 4px; }
+.list dd { color: #333; }
+
+@media (max-width: 720px) {
+  .top { grid-template-columns: 1fr; gap: 24px; }
+  .photo { width: 160px; height: 213px; }
+  .list { grid-template-columns: 1fr; }
+}

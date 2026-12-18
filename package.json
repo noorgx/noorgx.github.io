@@ -8,7 +8,9 @@
     "start": "next start",
     "test:unit": "tsc --noEmit && vitest run",
     "sync": "tsx scripts/sync-content.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "og": "tsx scripts/og-images.ts",
+    "prebuild": "tsx scripts/og-images.ts"
   },
   "dependencies": {
     "next": "16.5.3",

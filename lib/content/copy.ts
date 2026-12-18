@@ -62,7 +62,7 @@ const strList = (v: unknown, where: string, name: string): string[] =>
 /** Throws on any em dash in any string of the parsed file. */
 export function rejectEmDash(value: unknown, where: string): void {
   if (typeof value === 'string') {
-    if (value.includes('—')) fail(where, `em dash in "${value.slice(0, 60)}"`);
+    if (value.includes('\u2014')) fail(where, `em dash in "${value.slice(0, 60)}"`);
   } else if (Array.isArray(value)) {
     value.forEach((v) => rejectEmDash(v, where));
   } else if (isObj(value)) {

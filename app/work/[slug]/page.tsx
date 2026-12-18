@@ -1,3 +1,4 @@
+import { pageMeta, ogImage } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -20,7 +21,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = loadProject(slug);
-  return { title: p.headline.join(" "), description: p.summary };
+  return pageMeta({
+    title: `${p.title.split(":")[0]}: ${p.headline.join(" ")}`,
+    description: p.summary,
+    path: `/work/${slug}/`,
+    image: ogImage(`work-${slug}`),
+  });
 }
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {

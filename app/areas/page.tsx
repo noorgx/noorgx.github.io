@@ -1,3 +1,4 @@
+import { pageMeta, ogImage } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AREAS } from "@/lib/content/types";
@@ -5,10 +6,12 @@ import { allProjects, loadArea } from "@/lib/content/load";
 import { CtaBar } from "@/components/CtaBar";
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Areas",
   description: "Thirteen areas of work, each with the projects built and tested in it.",
-};
+  path: "/areas/",
+  image: ogImage("areas"),
+});
 
 export default function AreasPage() {
   const projects = allProjects();

@@ -83,7 +83,7 @@ describe('loadProject', () => {
 
   it('throws on an em dash in the copy', () => {
     const { root, put } = scratch(['integration-hub']);
-    put('projects/integration-hub.yml', hub({ summary: 'Settles once — always.' }));
+    put('projects/integration-hub.yml', hub({ summary: 'Settles once \u2014 always.' }));
     expect(() => loadProject('integration-hub', root)).toThrow(/em dash/);
   });
 

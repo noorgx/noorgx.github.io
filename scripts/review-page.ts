@@ -2,7 +2,7 @@
 // before launch. Not part of the site. Usage: npx tsx scripts/review-page.ts <out-dir>
 import { mkdirSync, copyFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { AREAS } from '../lib/content/types';
+import { AREAS, type Area } from '../lib/content/types';
 import { allProjects, loadArea, loadHome } from '../lib/content/load';
 import { numberAppearsIn } from '../lib/content/provenance';
 
@@ -25,7 +25,8 @@ const areaHtml = AREAS.map((slug) => {
   <p class="meta">Photo: ${esc(a.photo.alt)} (by ${esc(a.photo.credit)})</p></div></div>`;
 }).join('\n');
 
-const projectHtml = AREAS.concat(['real-work' as never]).map((area) => {
+const groups: (Area | 'real-work')[] = [...AREAS, 'real-work'];
+const projectHtml = groups.map((area) => {
   const rows = projects.filter((p) => p.area === area).map((p) => {
     const src = [...p.results.map((r) => r.source), ...(p.facts ?? [])].find((s) => numberAppearsIn(p.keyNumber.value, s)) ?? '';
     const shown = p.show.map((l) => p.results.find((r) => r.label === l)).filter(Boolean)
