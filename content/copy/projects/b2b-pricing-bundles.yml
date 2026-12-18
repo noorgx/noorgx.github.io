@@ -1,0 +1,15 @@
+slug: b2b-pricing-bundles
+headline:
+  - "200 webhooks a second."
+  - "p95 8.6 ms."
+summary: "A Shopify app for wholesale sellers: quantity tier prices for B2B buyers and product bundles, calculated by two Rust Functions inside Shopify checkout. Tested against a simulator of Shopify's Admin schema."
+keyNumber:
+  value: "8.6 ms"
+  meaning: "p95 at 200 deliveries a second, one in three a repeat, 0 errors"
+show:
+  - "Webhook ingest (k6)"
+  - "Outbox drain under Shopify's cost limit"
+  - "Tier discount function, 200-line cart"
+  - "Bundle function, 200-line cart, 100 bundles"
+strong: true
+draft: true

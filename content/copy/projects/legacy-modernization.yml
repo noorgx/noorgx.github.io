@@ -1,0 +1,22 @@
+slug: legacy-modernization
+headline:
+  - "54,001 reads,"
+  - "0 failed."
+summary: "Moves the eShopOnWeb .NET monolith to services with the strangler fig pattern while it serves traffic. A gateway and a feature flag shift catalog reads to a new Rust service, request by request."
+keyNumber:
+  value: "54,001"
+  meaning: "catalog reads through shadow, 10%, 50%, 100% and a rollback, 0 failed"
+show:
+  - "Cutover under load: 150 reads/s through shadow, 10%, 50%, 100%, rollback to 0%, back to 100%"
+  - "Contract parity, monolith vs new service, 100 requests field by field"
+  - "At 1,500 reads/s"
+  - "CDC freshness: admin price change to visible in the new service"
+strong: true
+draft: true
+stack:
+  - "YARP gateway"
+  - "Rust"
+  - ".NET"
+  - "Debezium"
+  - "Redpanda"
+  - "OpenFeature"

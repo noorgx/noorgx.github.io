@@ -1,0 +1,22 @@
+slug: video-analytics
+headline:
+  - "193 frames a second"
+  - "on one GPU."
+summary: "Public MOT16 sequences play the part of IP cameras. The system counts people and vehicles live, tracks them across frames, and measures zone occupancy and dwell time, with alerts and a dashboard. Inference runs in a Rust service on the GPU."
+keyNumber:
+  value: "193 to 195 frames/s"
+  meaning: "capacity of one RTX 5060 Ti, enough for 7 cameras at 25 fps"
+show:
+  - "Live pipeline, 2 cameras on one GPU"
+  - "Inference service (Rust, ONNX Runtime CUDA 13, YOLO11s 640)"
+  - "Capacity, one RTX 5060 Ti"
+  - "Tracking on 3 held-out MOT16 sequences (ByteTrack)"
+strong: true
+draft: true
+stack:
+  - "Rust"
+  - "ONNX Runtime"
+  - "YOLO11"
+  - "ByteTrack"
+  - "Python"
+  - "React"

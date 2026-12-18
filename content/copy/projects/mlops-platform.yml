@@ -1,0 +1,21 @@
+slug: mlops-platform
+headline:
+  - "0.908 vs 0.263"
+  - "fine-tuned vs prompted."
+summary: "A churn model that trains, serves, watches itself for drift and retrains. Only a model that beats the current champion reaches production. Also a LoRA fine-tune measured against prompting."
+keyNumber:
+  value: "0.908"
+  meaning: "accuracy of a LoRA fine-tune on AG News, against 0.263 for zero-shot prompting on the same 400 examples"
+show:
+  - "Champion churn model (8,000 rows, churn rate 0.24)"
+  - "Drift retrain (12,000 rows)"
+  - "LoRA fine-tune (AG News, 4 classes)"
+  - "Zero-shot prompting, Qwen2.5-0.5B, same 400 examples"
+strong: true
+draft: true
+stack:
+  - "Feast"
+  - "Prefect"
+  - "LightGBM"
+  - "MLflow"
+  - "BentoML"

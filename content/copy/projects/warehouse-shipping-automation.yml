@@ -1,0 +1,15 @@
+slug: warehouse-shipping-automation
+headline:
+  - "60 orders at once,"
+  - "0 oversold rows."
+summary: "The fulfilment back office for a Shopify store with two UK warehouses and a Dutch 3PL: multi-location stock with oversell-proof reservations, rate shopping across EasyPost and Shippo, labels, tracking emails, a returns portal and Odoo sync."
+keyNumber:
+  value: "60 simultaneous orders"
+  meaning: "for the same SKU: exactly the available units allocated, the rest backordered"
+show:
+  - "Oversell"
+  - "End-to-end flows"
+  - "Carrier outage"
+  - "Odoo 20"
+strong: false
+draft: true

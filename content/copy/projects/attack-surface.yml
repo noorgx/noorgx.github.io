@@ -1,0 +1,21 @@
+slug: attack-surface
+headline:
+  - "551 raw results"
+  - "into 34 findings."
+summary: "A Rust engine finds, scans and tracks the exposed surface of a lab it deploys itself, merges and ranks the results, files them in DefectDojo and writes a pentest-style PDF. A manual pentest confirmed the critical issues."
+keyNumber:
+  value: "34 findings"
+  meaning: "ranked from 551 raw scanner results; a manual pentest confirmed 3 issues"
+show:
+  - "Automated findings, merged and ranked"
+  - "Manual pentest, confirmed with live exploit evidence"
+  - "Discovery and scanning (one full run, 862 s)"
+strong: true
+draft: true
+stack:
+  - "Rust"
+  - "DefectDojo"
+  - "nuclei"
+  - "OWASP ZAP"
+  - "OWASP Juice Shop and crAPI"
+  - "Terraform"

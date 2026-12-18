@@ -1,0 +1,15 @@
+slug: property-data-api
+headline:
+  - "1,085,447 real sales"
+  - "behind a keyed API."
+summary: "UK property sales sold as a data product, from HM Land Registry open data. An Airflow pipeline and dbt clean it, and a REST API serves it with keys, plans, rate limits, signed webhooks and daily files."
+keyNumber:
+  value: "1,085,447"
+  meaning: "UK property sales loaded from open government data and served through the API"
+show:
+  - "Real data loaded"
+  - "Change handling (CI, recorded files)"
+  - "API load (k6, 1.09M rows, 2 API processes)"
+  - "Rate limits"
+strong: true
+draft: true

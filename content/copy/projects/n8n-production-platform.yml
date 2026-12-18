@@ -1,0 +1,15 @@
+slug: n8n-production-platform
+headline:
+  - "139 leads a second."
+  - "0 errors."
+summary: "Self-hosted n8n set up the way a team runs it in production: queue mode with workers behind Traefik, monitoring, nightly backups with a tested restore, workflows versioned in Git, and custom TypeScript nodes."
+keyNumber:
+  value: "139/s"
+  meaning: "leads a second on one laptop with 4 workers and a connection budget"
+show:
+  - "Lead webhook latency (signed, stored, Slack note)"
+  - "Throughput ceiling, this laptop"
+  - "Worker failure"
+  - "End-to-end checks"
+strong: true
+draft: true

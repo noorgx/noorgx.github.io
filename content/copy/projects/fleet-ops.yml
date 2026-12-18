@@ -1,0 +1,22 @@
+slug: fleet-ops
+headline:
+  - "0 of 799 writes lost"
+  - "when a region died."
+summary: "A two-region fleet of Ubuntu hosts running Miniflux, managed end to end: Ansible, a Rust deploy agent with rolling restarts and rollback, monitoring and paging, encrypted backups and a region failover drill."
+keyNumber:
+  value: "0 of 799"
+  meaning: "acknowledged writes lost when region A was killed under load"
+show:
+  - "Region A killed hard under load (100 reads/s + 20 writes/s)"
+  - "Write outage"
+  - "Rolling deploy under 100 req/s (3 hosts, real package swap)"
+  - "Bad release (broken DB config) under load"
+strong: true
+draft: true
+stack:
+  - "Ansible"
+  - "Rust"
+  - "Prometheus"
+  - "Grafana"
+  - "restic"
+  - "Traefik"

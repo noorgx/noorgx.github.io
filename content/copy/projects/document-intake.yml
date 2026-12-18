@@ -1,0 +1,15 @@
+slug: document-intake
+headline:
+  - "99.3% of invoice fields"
+  - "read right."
+summary: "Tenants upload invoice PDFs and get checked JSON back. Seven Rust Lambdas extract the text and read the fields, arithmetic is verified, and anything that does not add up goes to review. Runs on a local AWS emulator."
+keyNumber:
+  value: "99.3%"
+  meaning: "header fields correct across 60 invoices (596 of 600)"
+show:
+  - "Header fields correct (10 per invoice)"
+  - "Sent to review by the checks"
+  - "Upload to result, 8 at a time"
+  - "Throughput"
+strong: true
+draft: true

@@ -1,0 +1,22 @@
+slug: saas-platform
+headline:
+  - "269,960 events,"
+  - "0 failed."
+summary: "A production-shaped multi-tenant SaaS core: a Rust ingest API, Postgres row-level security between tenants, an outbox for reliable events, read models built by CQRS, metered usage and Stripe billing."
+keyNumber:
+  value: "269,960"
+  meaning: "events in 3 back-to-back 30 s runs at 3,000 a second, p95 under 0.73 ms"
+show:
+  - "Ingest hot path, 3 back-to-back 30 s runs at 3,000 events/s"
+  - "Outbox relay"
+  - "Read model freshness under that load"
+  - "Quota"
+strong: true
+draft: true
+stack:
+  - "Rust"
+  - "Postgres"
+  - "Redpanda"
+  - "TypeScript"
+  - "Fastify"
+  - "Stripe"

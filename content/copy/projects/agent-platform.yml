@@ -1,0 +1,22 @@
+slug: agent-platform
+headline:
+  - "24 of 24 checks"
+  - "pass end to end."
+summary: "AI agents over company documents. Postgres row-level security decides who sees what, every answer gets a score, and each team has a cost cap. Fictional company, runs locally."
+keyNumber:
+  value: "24 of 24"
+  meaning: "end-to-end checks passed: access, guards, tools, tokens, scores and caps"
+show:
+  - "End-to-end smoke (access matrix, guards, tools, tokens, scores, caps)"
+  - "promptfoo offline evals: 15 accuracy, 7 access rights, 8 red team"
+  - "Unit + RLS tests (real Postgres)"
+  - "Scored answers in the audit table (210 questions this session)"
+strong: true
+draft: true
+stack:
+  - "Postgres row-level security"
+  - "LiteLLM gateway"
+  - "MCP"
+  - "promptfoo"
+  - "Docker"
+  - "Terraform (Azure)"

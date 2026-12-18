@@ -1,0 +1,15 @@
+slug: sales-research-agents
+headline:
+  - "0.846 to 0.899"
+  - "on a 200-case test set."
+summary: "A lead list goes in; agents research each company on the web, score it against an ideal customer profile and draft a first email. Nothing is sent until a person approves it. Prompts are versioned and scored."
+keyNumber:
+  value: "0.899"
+  meaning: "overall score after tuning with DSPy, up from 0.846; a person approves every send"
+show:
+  - "API under load (k6)"
+  - "Graph overhead, no model time"
+  - "Model time per lead"
+  - "Tests"
+strong: true
+draft: true

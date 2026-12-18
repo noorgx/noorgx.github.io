@@ -1,0 +1,15 @@
+slug: petclinic-api-contracts
+headline:
+  - "8 defects found,"
+  - "3 of them high."
+summary: "Tests for the Spring PetClinic microservices: Pact contracts with a can-i-deploy release gate, REST Assured and Newman API tests, and Schemathesis fuzzing. Eight defects reproduced and reported."
+keyNumber:
+  value: "8"
+  meaning: "defects reproduced and reported: 3 high, 3 medium, 2 low"
+show:
+  - "Pact"
+  - "REST Assured"
+  - "Schemathesis"
+  - "Defects found"
+strong: false
+draft: true

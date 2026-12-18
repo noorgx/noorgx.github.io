@@ -1,0 +1,21 @@
+slug: team-kit
+headline:
+  - "34 of 34 hook tests"
+  - "pass."
+summary: "One versioned Claude Code setup for a whole dev team: a team baseline with personal profiles on top, an installer with dry run and backups, checksum-verified releases, hook packs, MCP servers and evals."
+keyNumber:
+  value: "34 of 34"
+  meaning: "hook-pack scripts passed, each run with stdin JSON and exit codes as the tool runs them"
+show:
+  - "Installer"
+  - "Hook packs"
+  - "GitHub / Jira MCP"
+  - "Evals"
+strong: false
+draft: true
+stack:
+  - "TypeScript"
+  - "Rust"
+  - "PostgreSQL MCP"
+  - "GitHub and Jira MCP"
+  - "VS Code panel"

@@ -1,0 +1,22 @@
+slug: developer-api-platform
+headline:
+  - "500 requests a second."
+  - "0 failed."
+summary: "A contract-first shipping API: one OpenAPI file drives the SDKs, the reference docs and a fuzzer. API keys, OAuth2, plan rate limits, signed webhooks, v1 and v2 side by side. Fictional freight company."
+keyNumber:
+  value: "500 req/s"
+  meaning: "through Kong for 60 s: 30,001 requests, 0 failed"
+show:
+  - "Load (k6 through Kong, 70% reads, 30% creates, 50 accounts)"
+  - "Latency"
+  - "Contract fuzzing (Schemathesis 4.36, all checks)"
+  - "End-to-end smoke (generated Python SDK)"
+strong: true
+draft: true
+stack:
+  - "Spring Boot"
+  - "Kong"
+  - "Redis"
+  - "OpenAPI Generator"
+  - "React"
+  - "Terraform (AWS)"

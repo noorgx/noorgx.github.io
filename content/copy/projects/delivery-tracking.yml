@@ -1,0 +1,21 @@
+slug: delivery-tracking
+headline:
+  - "4,000 location fixes"
+  - "a second."
+summary: "An Android driver app, a Ktor server and a live dispatch board. Built offline first: a delivery made with no signal is never lost, sent twice or applied out of order."
+keyNumber:
+  value: "4,000 fixes/s"
+  meaning: "location fixes ingested per second by one container on a laptop, 0 errors"
+show:
+  - "Location ingest, 1 container, laptop (k6, 60 s)"
+  - "Drivers that load covers (1 fix / 10 s each)"
+  - "Server cold start"
+strong: false
+draft: true
+stack:
+  - "Kotlin"
+  - "Ktor"
+  - "Android"
+  - "WebSocket"
+  - "Leaflet + OpenStreetMap"
+  - "S3 / MinIO"

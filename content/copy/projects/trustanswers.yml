@@ -1,0 +1,15 @@
+slug: trustanswers
+headline:
+  - "13.3% to 91.7%"
+  - "by changing field order."
+summary: "A full B2B SaaS that answers security questionnaires from your own policies: sign-up, teams with roles, per-seat Stripe billing plus metered AI usage, and drafted answers with checked citations. Fictional sample company."
+keyNumber:
+  value: "91.7%"
+  meaning: "of 60 questions passed once the prompt put evidence first; 13.3% when it asked for the verdict first"
+show:
+  - "Stripe webhooks (k6, signed, 10% delivered twice)"
+  - "Review screen (20 signed-in users, 30 s)"
+  - "Answer drafting (retrieve + draft + checks + usage + write)"
+  - "Quota under contention"
+strong: true
+draft: true

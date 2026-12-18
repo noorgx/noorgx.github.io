@@ -1,0 +1,21 @@
+slug: saleor-e2e-framework
+headline:
+  - "116 of 116 tests pass"
+  - "in 5 runs, no retries."
+summary: "Test automation for Saleor, an open-source shop: Playwright with page objects and API-made test data, Cypress for the dashboard and components, accessibility and visual checks, and flaky-test detection with a nightly burn-in."
+keyNumber:
+  value: "116 of 116"
+  meaning: "tests passed in a 5-run burn-in with no retries, after fixing 2 flaky checkout tests (114 of 116 before)"
+show:
+  - "Playwright blocking suites (setup, unit, storefront, dashboard, journey, a11y)"
+  - "Burn-in x5, no retries, before fix"
+  - "Burn-in x5, no retries, after fix"
+  - "CI burn-in x5, no retries"
+strong: false
+draft: true
+stack:
+  - "Playwright"
+  - "Cypress"
+  - "TypeScript"
+  - "axe"
+  - "GitHub Actions"

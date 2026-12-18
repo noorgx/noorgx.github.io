@@ -1,0 +1,15 @@
+slug: template-scraper
+headline:
+  - "$0.0096 per 1,000 pages,"
+  - "not $42.07."
+summary: "Scraping with a model on every page costs tokens forever. This system calls the model once per site layout to write an extraction template, then a Rust or Python runner does every page. When a layout changes, the model repairs the template."
+keyNumber:
+  value: "$0.0096"
+  meaning: "per 1,000 pages with a template, against $42.07 when the model reads every page (Claude Opus 5.5 list prices)"
+show:
+  - "Rust = Python = ground truth"
+  - "Parse throughput, one thread, 10,000 pages"
+  - "HTTP crawl, 3,000 pages from the test web (Docker network)"
+  - "Tests"
+strong: true
+draft: true

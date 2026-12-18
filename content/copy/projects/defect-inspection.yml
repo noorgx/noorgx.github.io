@@ -1,0 +1,15 @@
+slug: defect-inspection
+headline:
+  - "0.999 AUROC"
+  - "from 5 good images."
+summary: "Finds defects on industrial parts after seeing a few good images. Borderline parts go to a person to paint masks, which feed the next training round. Tested on MVTec AD, a standard inspection benchmark."
+keyNumber:
+  value: "0.999"
+  meaning: "image AUROC on bottles after learning from 5 good images (MVTec AD)"
+show:
+  - "Training time"
+  - "Inference"
+  - "Segmentation, metal nut (39 held-out defects)"
+  - "Active learning (3 seeds)"
+strong: true
+draft: true

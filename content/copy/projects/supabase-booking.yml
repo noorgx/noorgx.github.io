@@ -1,0 +1,15 @@
+slug: supabase-booking
+headline:
+  - "100 requests, one slot."
+  - "1 booked, 99 rejected."
+summary: "Customers find a free time, book and pay, staff see a live week calendar, and reminders go out by email and push. Double booking is blocked in the database. Built on Supabase with Stripe and Firebase Cloud Messaging."
+keyNumber:
+  value: "1 booked, 99 rejected"
+  meaning: "100 simultaneous requests for one slot, all answered in about 200 ms"
+show:
+  - "Double booking"
+  - "Double booking at 300 racers, with advisory lock"
+  - "Database tests (pgTAP)"
+  - "Edge Function tests"
+strong: true
+draft: true

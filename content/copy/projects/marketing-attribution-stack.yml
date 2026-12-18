@@ -1,0 +1,22 @@
+slug: marketing-attribution-stack
+headline:
+  - "4.1 M events"
+  - "attributed in 27.8 s."
+summary: "Server-side tracking, ad spend from Google Ads and Meta, multi-touch attribution in SQL, and ROAS and CAC marts for Looker Studio and Tableau. All numbers come from synthetic data and local runs."
+keyNumber:
+  value: "27.8 s"
+  meaning: "whole pipeline for 500,000 users and 4.1 M events"
+show:
+  - "Pipeline, 500,000 users, 4.1 M events"
+  - "SQL vs Python reference"
+  - "Collector, k6 300 req/s x 60 s, 5 events each"
+  - "Local worker drain"
+strong: true
+draft: true
+stack:
+  - "dbt"
+  - "Python"
+  - "Google Ads API"
+  - "Meta Marketing API"
+  - "Looker Studio"
+  - "Tableau"

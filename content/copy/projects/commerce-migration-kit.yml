@@ -1,0 +1,15 @@
+slug: commerce-migration-kit
+headline:
+  - "302 of 302 orders"
+  - "match to the cent."
+summary: "A WooCommerce B2B plugin with tier prices and subscriptions, and a Magento 2 tool that moves products, customers, orders and SEO redirects to Shopify or BigCommerce. Runs are idempotent and resumable."
+keyNumber:
+  value: "302 of 302"
+  meaning: "order totals matched after migrating a Magento store to Shopify and BigCommerce"
+show:
+  - "Shopify run"
+  - "BigCommerce run"
+  - "Reconciliation"
+  - "Second run"
+strong: true
+draft: true

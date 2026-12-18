@@ -1,0 +1,22 @@
+slug: taxi-lakehouse
+headline:
+  - "313,132,335 trips"
+  - "through bronze."
+summary: "NYC taxi and app-ride trip records for 13 months: bronze, silver and gold tables on Delta Lake, a live stream into a 5-minute zone demand table, and a next-week demand forecast. Runs locally on Spark; Terraform and an Asset Bundle deploy it to Azure Databricks."
+keyNumber:
+  value: "313,132,335"
+  meaning: "trip rows loaded exactly once; 4,359,693 of them went to quarantine"
+show:
+  - "Rows through bronze"
+  - "Quarantined"
+  - "Forecast, 28-day backtest, 50 busiest zones"
+  - "Live stream, 60 s replay of 15 Oct 2025 at 60x"
+strong: true
+draft: true
+stack:
+  - "Spark"
+  - "Delta Lake"
+  - "Kafka"
+  - "LightGBM"
+  - "MLflow"
+  - "Azure Databricks"

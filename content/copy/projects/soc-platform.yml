@@ -1,0 +1,21 @@
+slug: soc-platform
+headline:
+  - "7 of 7"
+  - "attack techniques detected."
+summary: "A security operations pipeline: it collects logs, detects attacks mapped to MITRE ATT&CK, opens cases and contains the attack by isolating the host, blocking the IP or disabling the user. A language model writes a first triage summary per case."
+keyNumber:
+  value: "7 of 7"
+  meaning: "ATT&CK techniques in the attack simulation were detected"
+show:
+  - "ATT&CK techniques detected"
+  - "Alerts raised"
+  - "Enforcement actions"
+  - "Alert to action"
+strong: true
+draft: true
+stack:
+  - "Rust"
+  - "Python"
+  - "OpenSearch"
+  - "FastAPI"
+  - "Sigma-style rules"

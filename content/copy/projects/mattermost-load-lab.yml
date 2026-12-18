@@ -1,0 +1,15 @@
+slug: mattermost-load-lab
+headline:
+  - "420 to 840 req/s"
+  - "on the same hardware."
+summary: "Load, stress and soak tests for a self-hosted Mattermost, including websocket delivery, with pass and fail SLOs in CI. The tests found the bottleneck: too many database connections on 2 CPUs."
+keyNumber:
+  value: "~420 -> ~840 req/s"
+  meaning: "capacity within the SLO after changing MaxOpenConns from 100 to 20"
+show:
+  - "Capacity within SLO"
+  - "At ~630 req/s"
+  - "Soak, 30 min"
+  - "Errors"
+strong: true
+draft: true

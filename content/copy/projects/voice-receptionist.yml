@@ -1,0 +1,21 @@
+slug: voice-receptionist
+headline:
+  - "8 of 8 phone calls"
+  - "pass over real audio."
+summary: "A phone receptionist on LiveKit Agents. It answers from the clinic's facts, books into a calendar, confirms appointments by outbound call and hands callers to the front desk when they ask. Fictional clinic, simulated callers."
+keyNumber:
+  value: "8 of 8"
+  meaning: "simulated calls over real audio passed: 3 bookings, 3 FAQ, 2 handovers"
+show:
+  - "Simulated phone calls over real audio (3 bookings, 3 FAQ, 2 handovers)"
+  - "What the caller hears: end of their line to the first agent sound"
+  - "Tests"
+strong: true
+draft: true
+stack:
+  - "LiveKit Agents"
+  - "faster-whisper"
+  - "Ollama"
+  - "Kokoro"
+  - "CalDAV"
+  - "Terraform (AWS)"

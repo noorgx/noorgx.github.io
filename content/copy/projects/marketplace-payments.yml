@@ -1,0 +1,15 @@
+slug: marketplace-payments
+headline:
+  - "515 maker payouts."
+  - "0 failures."
+summary: "A handmade-goods marketplace on Stripe Connect: one checkout for several makers, VAT collected by the marketplace, each maker paid after delivery, refunds and disputes that never pay or take money twice, and a ledger that sums to zero."
+keyNumber:
+  value: "515"
+  meaning: "maker payouts in a 300-order load run, 0 failures"
+show:
+  - "Money load run"
+  - "Reconciliation"
+  - "Webhook inbox (k6, production build)"
+  - "Oversell"
+strong: true
+draft: true

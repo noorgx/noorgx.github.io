@@ -1,0 +1,22 @@
+slug: idp-platform
+headline:
+  - "Commit to running:"
+  - "15 s."
+summary: "A developer picks a template and gets a repo, a pipeline, manifests, health checks, metrics and a catalog entry. The commit is the deploy: ArgoCD keeps the cluster matching git."
+keyNumber:
+  value: "15 s"
+  meaning: "from a git change to 3 available replicas; a manual change is reverted in 13 s"
+show:
+  - "Applications reconciled from this GitHub repo"
+  - "Pods running"
+  - "Manual drift (svc-web scaled to 0 with kubectl)"
+  - "Git-only change (svc-api 2 to 3 replicas)"
+strong: true
+draft: true
+stack:
+  - "Backstage"
+  - "ArgoCD"
+  - "EKS"
+  - "Karpenter"
+  - "Terraform"
+  - "Prometheus and Grafana"

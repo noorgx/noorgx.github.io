@@ -1,0 +1,15 @@
+slug: commerce-channel-sync
+headline:
+  - "120 orders at once."
+  - "0 oversold."
+summary: "One warehouse ledger feeding Shopify, TikTok Shop and Amazon. Orders from every channel reserve the same stock, and each change goes back to every channel within seconds, inside each provider's rate limits."
+keyNumber:
+  value: "0 oversold"
+  meaning: "120 simultaneous orders across 3 channels reserved 237 of 237 units"
+show:
+  - "Oversell"
+  - "Propagation p95"
+  - "Load"
+  - "Full resync"
+strong: true
+draft: true

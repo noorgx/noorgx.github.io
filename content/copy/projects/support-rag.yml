@@ -1,0 +1,21 @@
+slug: support-rag
+headline:
+  - "95.3% of questions"
+  - "answered, with citations."
+summary: "Answers customer questions from a help center with citations, in the customer's language, on a web widget, Slack and WhatsApp. Low scores and off-topic questions go to a person as a Zendesk ticket."
+keyNumber:
+  value: "95.3%"
+  meaning: "of in-scope questions answered (61 of 64); 7 of 8 off-topic ones handed to a person"
+show:
+  - "In-scope questions answered"
+  - "Correct page cited, when answered"
+  - "Non-English questions answered"
+  - "Off-topic handed to a person"
+strong: true
+draft: true
+stack:
+  - "Postgres full-text search"
+  - "Ollama"
+  - "Zendesk"
+  - "Slack"
+  - "WhatsApp"

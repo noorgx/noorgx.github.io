@@ -1,0 +1,15 @@
+slug: modern-data-stack
+headline:
+  - "99.78% matched."
+  - "247,883 rows in 2.3 s."
+summary: "A growing shop's four SaaS tools (Shopify, Stripe, HubSpot, GA4) loaded into one warehouse, modeled as a tested star schema, run as one asset graph and served to Power BI with per-team row-level security."
+keyNumber:
+  value: "99.78%"
+  meaning: "of orders matched to payments across 247,883 rows, reconciled in 2.3 s"
+show:
+  - "First load"
+  - "Load a week later"
+  - "Reconciliation (Polars)"
+  - "dbt build"
+strong: true
+draft: true

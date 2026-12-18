@@ -1,0 +1,14 @@
+slug: flutter-salon-booking
+headline:
+  - "14 database tests"
+  - "against double booking."
+summary: "A Flutter app for salons and clinics: find a time, book, pay and get reminders, working offline. A Postgres constraint stops double booking, and Stripe's signed webhook is the only thing that books. Own Supabase back end."
+keyNumber:
+  value: "14"
+  meaning: "database tests: overlap refused, idempotent client_ref, security between customers"
+show:
+  - "Flutter tests"
+  - "Database tests (pgTAP)"
+  - "Edge Function tests"
+strong: false
+draft: true

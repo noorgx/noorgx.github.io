@@ -1,0 +1,15 @@
+slug: ai-ops-inbox
+headline:
+  - "0.96 category accuracy."
+  - "Failures wait for a person."
+summary: "Reads email, web forms and scanned documents, pulls out invoices, orders and leads with one fixed schema, and routes them. Items that fail a check wait for a person in Slack."
+keyNumber:
+  value: "0.96"
+  meaning: "category accuracy on the labelled test set; 2 spam missed"
+show:
+  - "Category accuracy"
+  - "Key-field accuracy"
+  - "Routing decision vs ground truth"
+  - "Scanned invoices read correctly (OCR)"
+strong: true
+draft: true

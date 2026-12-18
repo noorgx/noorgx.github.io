@@ -1,0 +1,15 @@
+slug: fabric-exec-suite
+headline:
+  - "2,349,091 sales lines"
+  - "in 56 s."
+summary: "Executive, finance and operations reporting on Microsoft Fabric: a lakehouse, a Power BI model with row-level security and a three-page report, Git-based deployment, and a web app that answers plain-English questions with guarded text-to-SQL."
+keyNumber:
+  value: "2,349,091"
+  meaning: "sales lines through bronze, silver and gold in 56 s, 0 rows quarantined"
+show:
+  - "Lakehouse run, 1M-order edition"
+  - "Semantic model"
+  - "Text-to-SQL guardrails"
+  - "Query speed on 2.3M lines"
+strong: true
+draft: true

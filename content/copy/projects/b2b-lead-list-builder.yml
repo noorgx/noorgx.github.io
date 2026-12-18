@@ -1,0 +1,21 @@
+slug: b2b-lead-list-builder
+headline:
+  - "93,953 records"
+  - "deduped in 5.0 s."
+summary: "Collects company data from public, licensed sources, crawls company sites, removes duplicates, validates emails, scores leads against an ideal customer profile and exports to Excel. Tested on synthetic data and fake sites."
+keyNumber:
+  value: "93,953"
+  meaning: "company records deduplicated in 5.0 s at precision 0.996"
+show:
+  - "Dedupe, 93,953 records"
+  - "Same 93,953 with plain rules"
+  - "Crawl, 300 fake sites, 4 pages each"
+  - "Tests"
+strong: true
+draft: true
+stack:
+  - "Splink"
+  - "DuckDB"
+  - "OpenStreetMap"
+  - "Wikidata"
+  - "Excel export"

@@ -1,0 +1,13 @@
+slug: mobile-browser-lab
+headline:
+  - "18/18 browser tests"
+  - "on 3 browsers."
+summary: "One docker compose file starts a whole test lab: Android emulators with Appium, a Selenium Grid with video, and the apps to test. The same file runs every device as its own CI job. No cloud device farm."
+keyNumber:
+  value: "18/18"
+  meaning: "MediaWiki tests passed on Chrome, Firefox and Edge in parallel, about 9 s"
+show:
+  - "Android journey"
+  - "Cross-browser"
+strong: false
+draft: true

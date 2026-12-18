@@ -1,0 +1,15 @@
+slug: market-data-platform
+headline:
+  - "20,000 trades"
+  - "in 12 s."
+summary: "Public trade feeds from Coinbase and Kraken flow through Rust services on Cloud Run and Pub/Sub into BigQuery. Bad values go to quarantine, duplicates are removed, and Dataform builds candles, a cross-venue spread and a data-quality table."
+keyNumber:
+  value: "12 s"
+  meaning: "from 20,000 recorded trades to BigQuery, duplicates dropped, 0 publish failures"
+show:
+  - "End to end, 20,000 recorded trades + 10% duplicate deliveries"
+  - "Dedupe"
+  - "Validator batches"
+  - "100,000 trades at a 10,000/s target"
+strong: true
+draft: true

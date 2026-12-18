@@ -1,0 +1,14 @@
+slug: wholesale-order-system
+headline:
+  - "1,000 orders,"
+  - "exactly 2,000 units."
+summary: "A B2B ordering portal for a distributor: customer portal, staff back office and REST API. Stock is reserved at order time and never oversold, credit limits hold big orders for approval, and invoices have gapless numbers. Demo data."
+keyNumber:
+  value: "1,000 orders"
+  meaning: "placed in an order rush on one SKU; 2,001 more were refused with 409"
+show:
+  - "1,000 orders placed, exactly 2,000 units"
+  - "Order rush on one SKU (POST /orders)"
+  - "Catalog with tier prices (GET /products)"
+strong: true
+draft: true

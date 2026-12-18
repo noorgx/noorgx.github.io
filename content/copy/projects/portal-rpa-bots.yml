@@ -1,0 +1,13 @@
+slug: portal-rpa-bots
+headline:
+  - "74 audited steps,"
+  - "68 with screenshots."
+summary: "Bots that work web portals through the browser because the portals offer no API: download invoices, update CRM records, submit forms. Retries, a screenshot per step, an audit log, and a vision-model fallback when a page changes."
+keyNumber:
+  value: "74 audited steps"
+  meaning: "on the live portals, all asserted from the audit database; 68 have screenshots"
+show:
+  - "End to end on the live portals"
+  - "Tests"
+strong: false
+draft: true

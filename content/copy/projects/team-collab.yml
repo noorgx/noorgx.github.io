@@ -1,0 +1,15 @@
+slug: team-collab
+headline:
+  - "10,000 sockets."
+  - "1,011,200 of 1,011,200 delivered."
+summary: "A real-time team app: chat with threads and mentions, presence, kanban boards, file uploads, search and thread summaries. Messages carry sequence numbers, so a reconnecting client catches up with no gaps. Fictional company."
+keyNumber:
+  value: "10,000 of 10,000"
+  meaning: "websocket clients connected in 14.1 s, with every message delivered"
+show:
+  - "Websocket load: 10,000 sockets, 100 channels, 169 messages/s for 60 s"
+  - "End-to-end smoke (real sockets over both instances)"
+  - "Search, 20 questions (13 phrased without the message's words)"
+  - "Websocket load: 5,000 sockets, 50 channels, 49 messages/s"
+strong: true
+draft: true

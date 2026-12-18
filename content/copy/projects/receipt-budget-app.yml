@@ -1,0 +1,19 @@
+slug: receipt-budget-app
+headline:
+  - "1,201 uploads,"
+  - "0 errors."
+summary: "A phone app that reads receipts: photograph one, a vision model extracts it, and spending shows against monthly budgets. Works offline. Demo data, and the load test uses a fake extractor so no tokens are spent."
+keyNumber:
+  value: "0 of 1,201"
+  meaning: "errors in a load run of 20 photo uploads a second, p95 20.0 ms"
+show:
+  - "Upload a 300 KB photo (POST /v1/receipts)"
+strong: false
+draft: true
+stack:
+  - "Expo"
+  - "React Native"
+  - "Node"
+  - "PostgreSQL"
+  - "Valkey"
+  - "Azure Container Apps"

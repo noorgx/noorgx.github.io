@@ -1,0 +1,22 @@
+slug: ecommerce-ml-insights
+headline:
+  - "Late orders: 2.57 stars."
+  - "On time: 4.29."
+summary: "Ecommerce analytics on public data: late delivery against review score, A/B test analysis, a daily order forecast, churn and review themes, served through a scoring API and a Streamlit app."
+keyNumber:
+  value: "2.57 stars vs 4.29"
+  meaning: "average review score, late vs on-time orders, across 96,478 orders"
+show:
+  - "Does late delivery hurt reviews?"
+  - "How many A/B \"wins\" are real?"
+  - "How well can daily orders be forecast?"
+  - "Who will stop buying?"
+strong: true
+draft: true
+stack:
+  - "XGBoost"
+  - "Prophet"
+  - "FastAPI"
+  - "Streamlit"
+  - "SHAP"
+  - "Cloud Run"

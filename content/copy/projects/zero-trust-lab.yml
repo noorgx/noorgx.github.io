@@ -1,0 +1,20 @@
+slug: zero-trust-lab
+headline:
+  - "13 of 13"
+  - "network policy checks pass."
+summary: "Turns a flat office network with a shared VPN into zero trust: 7 segmented zones, SSO with MFA, per-app access through an identity-aware proxy and a tailnet for remote access. The same pentest runs against both networks. Fictional office."
+keyNumber:
+  value: "13 of 13"
+  meaning: "network and device policy checks passed; a pentest from an office desk found 5 open services before and 1 after"
+show:
+  - "Identity, browser-style through proxy and IdP"
+  - "Network and device policy"
+strong: true
+draft: true
+stack:
+  - "Keycloak"
+  - "Pomerium"
+  - "Headscale"
+  - "WireGuard"
+  - "Wazuh"
+  - "Terraform (AWS)"

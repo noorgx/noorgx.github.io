@@ -1,0 +1,15 @@
+slug: azure-ai-platform
+headline:
+  - "34 of 34 answers"
+  - "with the exact fact."
+summary: "A private Azure platform that several teams build LLM apps on. A gateway gives each team a token limit and a monthly quota and attributes cost per team. A handbook assistant runs on it."
+keyNumber:
+  value: "34 of 34"
+  meaning: "handbook questions answered with the exact fact"
+show:
+  - "Answers with the exact fact"
+  - "Budget accuracy"
+  - "Added latency"
+  - "Failover"
+strong: true
+draft: true

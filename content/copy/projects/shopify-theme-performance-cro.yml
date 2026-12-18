@@ -1,0 +1,13 @@
+slug: shopify-theme-performance-cro
+headline:
+  - "4.2 KB of JavaScript"
+  - "for the bundle offer."
+summary: "A Shopify theme on Horizon for a demo coffee store: 5 custom product blocks, a bundle offer, a GA4 funnel through a sandboxed pixel, an A/B test plan and a speed budget in CI. Not client results."
+keyNumber:
+  value: "4.2 KB"
+  meaning: "raw JavaScript, 1.6 KB gzip, loaded only on products with a bundle"
+show:
+  - "Theme Check"
+  - "JS added"
+strong: false
+draft: true

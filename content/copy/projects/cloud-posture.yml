@@ -1,0 +1,21 @@
+slug: cloud-posture
+headline:
+  - "19 failing checks"
+  - "down to 5."
+summary: "A small Vanta for AWS, Azure and Microsoft 365. Scans 10 CIS checks, writes findings in one format, scores CIS, ISO 27001 and SOC 2, and fixes issues automatically. AWS runs live against an emulator; Azure and Microsoft 365 use sample outputs."
+keyNumber:
+  value: "19 → 5"
+  meaning: "failing checks before and after auto-remediation, on an AWS emulator"
+show:
+  - "Failing"
+  - "CIS AWS requirements passing"
+  - "Remediation run"
+  - "Drift"
+strong: true
+draft: true
+stack:
+  - "Rust"
+  - "AWS Lambda"
+  - "Terraform"
+  - "OCSF"
+  - "Athena and DuckDB"

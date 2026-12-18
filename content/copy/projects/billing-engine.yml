@@ -1,0 +1,15 @@
+slug: billing-engine
+headline:
+  - "3,413 invoices."
+  - "Billed twice: 0."
+summary: "A billing engine for a SaaS product: trials, seats, proration, metered usage, tax, dunning and one interface over Stripe, PayPal and Paddle. A year of simulated customers ran in 153 s."
+keyNumber:
+  value: "3,413"
+  meaning: "invoices over 365 simulated days, none billed or paid twice"
+show:
+  - "Invoices"
+  - "Billed twice / paid twice"
+  - "Gateway captured vs engine ledger"
+  - "Throughput"
+strong: true
+draft: true

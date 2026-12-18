@@ -1,0 +1,15 @@
+slug: agency-ops-os
+headline:
+  - "283 requests a second."
+  - "0 errors."
+summary: "A back office for a small agency: client onboarding, one Stripe draft invoice per client from billable hours, weekly reports and a client portal. Tested on synthetic data, runs on one small VM."
+keyNumber:
+  value: "283 req/s"
+  meaning: "steady load for 60 s: 18,082 requests, 0 errors"
+show:
+  - "Load, steady state, 60 s"
+  - "Unit + contract tests"
+  - "Integration (Postgres, pg-boss, stripe-mock, fake Airtable and Notion)"
+  - "Cold report, 5,000 time entries"
+strong: true
+draft: true

@@ -1,0 +1,21 @@
+slug: integration-hub
+headline:
+  - "5,000 payments."
+  - "Exactly once."
+summary: "One hub between a company's systems and outside APIs. It takes payment webhooks, drops duplicates, retries failing providers with idempotency keys and parks bad payments in a dead-letter queue. The providers are simulators that misbehave on purpose."
+keyNumber:
+  value: "5,000"
+  meaning: "payments settled exactly once; 501 duplicate deliveries created no work"
+show:
+  - "Inbox rows"
+  - "Invoices"
+  - "Dead letters"
+  - "End to end"
+strong: true
+draft: true
+stack:
+  - "Temporal"
+  - "Redis"
+  - "Rust"
+  - "Docker"
+  - "Terraform (AWS)"
