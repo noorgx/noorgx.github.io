@@ -1,0 +1,10 @@
+.card { padding: var(--inset); display: flex; flex-direction: column; min-width: 0; }
+.row { padding-bottom: 48px; min-width: 0; }
+.title { font-size: 22px; font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; overflow-wrap: break-word; }
+.title a:hover { color: var(--blue); }
+.sub { color: var(--soft); font-size: 17px; font-weight: 500; margin-top: 2px; }
+.text { margin-top: 16px; }
+.num { margin-top: 12px; font-size: 15px; color: #2b3240; }
+.num b { color: var(--ink); font-size: 16px; }
+.more { display: inline-block; margin-top: 20px; align-self: flex-start; }
+.card .more { margin-top: auto; padding-top: 20px; }

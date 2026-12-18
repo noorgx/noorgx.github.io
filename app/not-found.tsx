@@ -1,18 +1,21 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
+import styles from "@/components/listing/Listing.module.css";
 
 export default function NotFound() {
   return (
-    <section className="wrap" style={{ padding: "80px 0 40px" }}>
-      <div className="label">404</div>
-      <h1 style={{ fontSize: "clamp(40px, 7vw, 72px)", letterSpacing: "-0.04em", lineHeight: 1, margin: "12px 0 20px", fontWeight: 600 }}>
-        This page does not exist.
-      </h1>
-      <p style={{ fontSize: 18, marginBottom: 24 }}>
-        The work is on the <Link href="/" style={{ textDecoration: "underline" }}>home page</Link> and under{" "}
-        <Link href="/areas/" style={{ textDecoration: "underline" }}>areas</Link>.
-      </p>
-      <Button href="/">Back to the home page</Button>
-    </section>
+    <div className={`wrap listing ${styles.page}`}>
+      <section className={`card inset ${styles.missing}`}>
+        <div className="label">404</div>
+        <h1 className={styles.h1}>This page does not exist.</h1>
+        <p className={styles.intro}>
+          The work is on the <Link href="/" className={styles.inline}>home page</Link> and under{" "}
+          <Link href="/areas/" className={styles.inline}>areas</Link>.
+        </p>
+        <div className={styles.open}>
+          <Button href="/">Back to the home page</Button>
+        </div>
+      </section>
+    </div>
   );
 }

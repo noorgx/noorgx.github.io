@@ -1,10 +1,13 @@
 import { pageMeta, ogImage } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AREAS } from "@/lib/content/types";
-import { allProjects, loadArea } from "@/lib/content/load";
+import { catalog } from "@/lib/catalog";
+import { toItem } from "@/lib/listing";
+import { Crumbs } from "@/components/Crumbs";
 import { CtaBar } from "@/components/CtaBar";
-import styles from "./page.module.css";
+import { ListingHead } from "@/components/listing/ListingHead";
+import { AreasGrid } from "@/components/listing/AreasGrid";
+import styles from "@/components/listing/Listing.module.css";
 
 export const metadata: Metadata = pageMeta({
   title: "Areas",
@@ -14,43 +17,23 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function AreasPage() {
-  const projects = allProjects();
-  const cards = AREAS.map((slug) => {
-    const a = loadArea(slug);
-    return { a, count: projects.filter((p) => p.area === slug).length };
-  });
+  const { areas, showcase } = catalog();
 
   return (
-    <>
-      <div className={`wrap ${styles.head}`}>
-        <div className="label">Areas</div>
-        <h1 className={styles.h1}>What I build</h1>
-        <p className={styles.lead}>Pick the kind of work you need and see what I built for it.</p>
+    <div className={`wrap listing ${styles.page}`}>
+      <div className="inset">
+        <Crumbs trail={[{ name: "Home", href: "/" }, { name: "Areas" }]} />
       </div>
-      <ul className={`wrap ${styles.grid}`} aria-label="Areas">
-        {cards.map(({ a, count }) => (
-          <li key={a.slug} className={styles.card}>
-            <Link href={`/areas/${a.slug}/`} className={styles.link}>
-              <span className={styles.photo}>
-                <img src={`/static/areas/${a.slug}.webp`} alt="" />
-              </span>
-              <span className={styles.body}>
-                <span className={styles.title}>{a.title}</span>
-                <span className={styles.count} data-count={count}>
-                  {count} {count === 1 ? "project" : "projects"}
-                </span>
-                <span className={styles.intro}>{a.intro.split("\n")[0]}</span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <div className={`wrap ${styles.real}`}>
+      <ListingHead title="What I build" count={showcase.length}>
+        <p className={styles.intro}>Pick the kind of work you need and see what I built for it.</p>
+      </ListingHead>
+      <AreasGrid areas={areas} items={showcase.map(toItem)} />
+      <div className={`inset ${styles.note}`}>
         <p>
           Want to see a product I run in production? <Link href="/work/jigsolos/">Read about JigsolOS</Link>.
         </p>
       </div>
       <CtaBar title="Need something like this built?" />
-    </>
+    </div>
   );
 }

@@ -3,11 +3,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AREAS, type Area } from "@/lib/content/types";
-import { allProjects, loadArea } from "@/lib/content/load";
-import { Banner } from "@/components/area/Banner";
-import { ProjectRow } from "@/components/area/ProjectRow";
+import { loadArea } from "@/lib/content/load";
+import { catalog } from "@/lib/catalog";
+import { toItem } from "@/lib/listing";
+import { Crumbs } from "@/components/Crumbs";
 import { CtaBar } from "@/components/CtaBar";
-import styles from "./page.module.css";
+import { ListingHead } from "@/components/listing/ListingHead";
+import { ProjectItem } from "@/components/listing/ProjectItem";
+import styles from "@/components/listing/Listing.module.css";
 
 type Props = { params: Promise<{ area: string }> };
 
@@ -27,30 +30,44 @@ export default async function AreaPage({ params }: Props) {
   const { area } = await params;
   if (!(AREAS as readonly string[]).includes(area)) notFound();
   const a = loadArea(area as Area);
-  // Strong projects first; the sort is stable, so the repo map order holds within each group.
-  const projects = allProjects()
-    .filter((p) => p.area === a.slug)
-    .sort((x, y) => Number(y.strong) - Number(x.strong));
+  const { areas, byArea } = catalog();
+  const items = byArea.get(a.slug)!.map(toItem);
+  const others = areas.filter((o) => o.slug !== a.slug);
 
   return (
-    <>
-      <nav aria-label="Breadcrumb" className={`wrap ${styles.crumbs}`}>
-        <Link href="/areas/">Areas</Link>
-        <span aria-hidden="true"> / </span>
-        <span aria-current="page">{a.title}</span>
-      </nav>
-      <Banner area={a} />
-      <ul className={`wrap ${styles.skills}`} aria-label="Skills">
-        {a.skills.map((s) => (
-          <li key={s}>{s}</li>
+    <div className={`wrap listing ${styles.page}`}>
+      <div className="inset">
+        <Crumbs trail={[{ name: "Home", href: "/" }, { name: "Areas", href: "/areas/" }, { name: a.title }]} />
+      </div>
+      <ListingHead title={a.title} count={items.length}>
+        {a.intro.split("\n").map((line) => (
+          <p key={line} className={styles.intro}>{line}</p>
+        ))}
+        <ul className={`chips ${styles.skills}`} aria-label="Skills">
+          {a.skills.map((s) => (
+            <li key={s} className="chip">{s}</li>
+          ))}
+        </ul>
+      </ListingHead>
+      <ul className={styles.grid} aria-label="Projects">
+        {items.map((item) => (
+          <ProjectItem key={item.slug} item={item} />
         ))}
       </ul>
-      <ul className={`wrap ${styles.list}`} aria-label="Projects">
-        {projects.map((p) => (
-          <ProjectRow key={p.slug} project={p} />
-        ))}
-      </ul>
+      <section className={`inset ${styles.section}`} aria-labelledby="other-areas">
+        <h2 id="other-areas" className={`label ${styles.sectionHead}`}>Other areas</h2>
+        <ul className="chips">
+          {others.map((o) => (
+            <li key={o.slug}>
+              <Link href={`/areas/${o.slug}/`} className="chip">
+                {o.title} <small>{o.count}</small>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <Link href="/areas/" className={`more ${styles.back}`}>All areas</Link>
+      </section>
       <CtaBar title="Need something like this built?" />
-    </>
+    </div>
   );
 }
