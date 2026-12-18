@@ -1,16 +1,25 @@
+.header { position: relative; z-index: 2; }
 .nav {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 16px;
-  padding: 24px 0;
-  font-size: 15px;
+  gap: 12px 56px;
+  min-height: var(--nav-h);
+  font-size: 16px;
 }
-.brand { font-weight: 700; font-size: 18px; }
-.links { display: flex; gap: 26px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
-.links > a:not([class]):hover { text-decoration: underline; text-underline-offset: 4px; }
+.brand {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: var(--blue);
+}
+.links { display: flex; gap: 36px; align-items: center; }
+.link { padding: 4px 0; border-bottom: 2px solid transparent; }
+.link:hover { color: var(--blue); }
+.link[aria-current="page"] { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
+.hire { margin-left: auto; }
 
-@media (max-width: 640px) {
-  .nav { align-items: flex-start; }
-  .links { gap: 14px; font-size: 14px; }
+@media (max-width: 720px) {
+  .nav { flex-wrap: wrap; align-content: center; gap: 10px 16px; }
+  .links { order: 3; width: 100%; gap: 22px; font-size: 15px; }
+  .hire { order: 2; }
 }

@@ -1,0 +1,13 @@
+.sky {
+  position: relative;
+  background: var(--sky);
+  margin-top: calc(-1 * var(--nav-h));
+  padding-top: var(--nav-h);
+  overflow: hidden;
+}
+.clouds { display: block; width: 100%; height: auto; aspect-ratio: 1440 / 200; min-height: 90px; }
+.tall .clouds { margin-top: -110px; position: relative; z-index: 0; }
+
+@media (max-width: 720px) {
+  .tall .clouds { margin-top: -30px; }
+}

@@ -1,0 +1,7 @@
+.crumbs { font-size: 14px; color: var(--soft); }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; }
+.crumbs li { overflow-wrap: anywhere; }
+.crumbs li + li::before { content: "/"; margin: 0 8px; color: #8a94a3; }
+.crumbs a { text-decoration: underline; text-decoration-color: #a9b7c6; text-underline-offset: 3px; }
+.crumbs a:hover { color: var(--blue); text-decoration-color: currentColor; }
+.center ol { justify-content: center; }

@@ -1,14 +1,27 @@
 :root {
-  --paper: #f6f5f1;
-  --ink: #111;
-  --soft: #5b5b5b;
-  --line: #e2e0d8;
-  --yellow: #ffe14d;
-  --sky: #dceffa;
-  --blue: #2440d8;
-  --label: #b4235a;
-  --wrap: 1180px;
-  --pad: clamp(20px, 4vw, 40px);
+  --ink: #0a0c10;
+  --soft: #4f5868;
+  --blue: #4242fa;
+  --blue-dark: #2c2cd6;
+  --h2: #2c0b8e;
+  --pink: #d1006c;
+  --page: #ebf4fa;
+  --chip: #c9e6f8;
+  --chip-hover: #b2dbf4;
+  /* Flat sky tones for the cloud band and the footer waves, back to front. */
+  --sky: #a6d8f3;
+  --sky-2: #c3e5f8;
+  --sky-3: #dff1fb;
+  --line: #d5e3ee;
+  --wrap: 1100px;
+  --pad: clamp(16px, 3vw, 24px);
+  --inset: 32px;
+  --nav-h: 84px;
+  --shadow: 0 1px 1px rgba(60, 100, 140, 0.1), 0 2px 4px rgba(60, 100, 140, 0.08), 0 6px 14px rgba(60, 100, 140, 0.08);
+}
+
+@media (max-width: 720px) {
+  :root { --inset: 20px; --nav-h: 112px; }
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -16,28 +29,63 @@
 html { -webkit-text-size-adjust: 100%; }
 
 body {
-  background: var(--paper);
+  background: #fff;
   color: var(--ink);
   font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
 
+/* Listing pages (area index, area pages, 404) sit on the pale blue page. */
+body:has(.listing) { background: var(--page); }
+
 a { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; }
 
-:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 2px; }
 
-.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
+.wrap { max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 0 var(--pad); }
+.inset { padding-inline: var(--inset); }
 
+/* Small uppercase section label, pink like a magazine kicker. */
 .label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--label);
+  color: var(--pink);
 }
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.more {
+  font-weight: 700;
+  font-size: 16px;
+}
+.more:hover { color: var(--blue); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  background: var(--chip);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 5px 11px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+a.chip:hover { background: var(--chip-hover); }
+.chip small { font-size: 13px; color: #2f5573; font-weight: 600; }
+.chip[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.chip[aria-pressed="true"] small { color: #dfe3ff; }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
