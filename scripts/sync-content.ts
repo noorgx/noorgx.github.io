@@ -94,7 +94,8 @@ function verify(projects: ProjectData[]): string[] {
     }
   }
   // This machine's user name, home folder and any Windows drive path.
-  const local = [userInfo().username, homedir()].filter((s) => s.length > 2);
+  // On a CI runner the user name is a generic word ("runner") that READMEs use, and it is not private: skip it there.
+  const local = [process.env.CI ? '' : userInfo().username, homedir()].filter((s) => s.length > 2);
   const leak = new RegExp(
     [...local.map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), '[a-z]:\\\\{1,2}users'].join('|'),
     'i',

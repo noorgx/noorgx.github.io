@@ -25,8 +25,9 @@ if (drafts.length && !allowDrafts) problems.push(`${drafts.length} copy files st
 // 2. No private strings or em dashes in the built text files.
 const user = userInfo().username.toLowerCase();
 const banned: [string, RegExp][] = [
-  ['em dash', /—/],
-  ['local user name', new RegExp(`\\b${user}\\b`, 'i')],
+  ['em dash', /\u2014/],
+  // On a CI runner the user name ("runner") is generic and not private: only check it on a local machine.
+  ...(process.env.CI ? [] : [['local user name', new RegExp(`\\b${user}\\b`, 'i')] as [string, RegExp]]),
   ['gmail address', /[a-z0-9._%+-]+@gmail\.com/i],
   ['Windows user path', /[A-Z]:[\\/]+Users[\\/]/i],
   ['home folder', new RegExp(homedir().replace(/[\\/]+/g, '[\\\\/]+'), 'i')],
