@@ -1,6 +1,6 @@
 slug: cloud-devops
 title: "Cloud & DevOps"
-intro: "Cloud platforms, pipelines and fleets that keep running when parts fail.\nA fleet lost a region and lost 0 of 799 writes. An internal platform goes from commit to 3 running replicas in 15 s."
+intro: "I set up cloud platforms, deploy pipelines and server fleets on AWS, Azure and Google Cloud.\nIn one test a whole region went down and my fleet lost 0 of 799 writes. My developer platform goes from a commit to 3 running copies in 15 s."
 skills:
   - "Terraform"
   - "Azure"

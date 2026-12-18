@@ -1,6 +1,6 @@
 slug: architecture
 title: "Architecture"
-intro: "Designs for systems that have to hold: exactly-once, tenant isolation, zero-downtime moves.\nA hub settled 5,000 payments exactly once. A legacy cutover served 54,001 reads with 0 failed."
+intro: "I design systems that can't lose data: payments processed once, customers kept apart, and moves off old systems with no downtime.\nMy integration hub processed 5,000 payments with no duplicates. My legacy cutover served 54,001 reads with 0 failed."
 skills:
   - "Exactly-once processing"
   - "Temporal workflows"

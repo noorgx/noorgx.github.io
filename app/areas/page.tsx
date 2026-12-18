@@ -8,7 +8,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = pageMeta({
   title: "Areas",
-  description: "Thirteen areas of work, each with the projects built and tested in it.",
+  description: "The projects I built, grouped by the kind of work.",
   path: "/areas/",
   image: ogImage("areas"),
 });
@@ -24,8 +24,8 @@ export default function AreasPage() {
     <>
       <div className={`wrap ${styles.head}`}>
         <div className="label">Areas</div>
-        <h1 className={styles.h1}>Thirteen areas, one builder</h1>
-        <p className={styles.lead}>Pick the kind of work you need. Each area lists what I built and tested in it.</p>
+        <h1 className={styles.h1}>What I build</h1>
+        <p className={styles.lead}>Pick the kind of work you need and see what I built for it.</p>
       </div>
       <ul className={`wrap ${styles.grid}`} aria-label="Areas">
         {cards.map(({ a, count }) => (
@@ -47,7 +47,7 @@ export default function AreasPage() {
       </ul>
       <div className={`wrap ${styles.real}`}>
         <p>
-          Looking for work on a live product? <Link href="/work/jigsolos/">Read the JigsolOS case study</Link>.
+          Want to see a product I run in production? <Link href="/work/jigsolos/">Read about JigsolOS</Link>.
         </p>
       </div>
       <CtaBar title="Need something like this built?" />

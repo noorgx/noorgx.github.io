@@ -1,6 +1,6 @@
 slug: machine-learning
 title: "Machine learning"
-intro: "Models that are measured, served and watched, not left in a notebook.\nA defect model reached 0.999 AUROC from 5 good images. One GPU ran 193 frames a second of video analytics."
+intro: "I train models and put them into production, with monitoring once they are live.\nMy defect detector reached 0.999 AUROC after seeing 5 good images. My video analytics ran 193 frames a second on one GPU."
 skills:
   - "PyTorch"
   - "Anomalib"

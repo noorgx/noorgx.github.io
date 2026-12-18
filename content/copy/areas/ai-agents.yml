@@ -1,6 +1,6 @@
 slug: ai-agents
 title: "AI agents"
-intro: "Agents that answer customers, take calls and research leads, with a person kept in the loop.\nVoice receptionist: 8 of 8 simulated calls pass. Support assistant: 95.3% of in-scope questions answered."
+intro: "I build AI agents that answer customers, take phone calls and research leads, with a person checking the risky steps.\nMy voice receptionist passed 8 of 8 test calls, and my support assistant answered 95.3% of the questions it should."
 skills:
   - "RAG"
   - "Hybrid search"

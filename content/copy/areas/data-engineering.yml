@@ -1,6 +1,6 @@
 slug: data-engineering
 title: "Data engineering"
-intro: "Pipelines from raw tables to reports people trust, with tests on every step.\nA lakehouse took 313,132,335 trip rows through bronze exactly once. Attribution on 4.1 M events runs in 27.8 s."
+intro: "I build data pipelines, from raw tables to the reports and dashboards a business runs on.\nMy lakehouse processed 313,132,335 taxi trip rows, each exactly once. My attribution models run over 4.1 M events in 27.8 s."
 skills:
   - "dbt"
   - "Delta Lake"

@@ -11,7 +11,7 @@ test("hero shows the headline, portrait, buttons and the Upwork stat", async ({ 
   await expect(hero.getByRole("link", { name: "Hire me on Upwork" })).toHaveAttribute("href", SITE.upworkUrl);
   await expect(hero.getByRole("link", { name: "See the work" })).toHaveAttribute("href", "#work");
   await expect(hero.getByText(SITE.upworkStat)).toBeVisible();
-  await expect(hero.getByText("CTO at Jigsol.ai. 52 working systems across 13 areas")).toBeVisible();
+  await expect(hero.getByText("I built myself, from phone agents to payment systems", { exact: false })).toBeVisible();
 });
 
 test("four proof items each link to a work page", async ({ page }) => {

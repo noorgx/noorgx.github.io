@@ -35,7 +35,7 @@ async function main() {
   mkdirSync(OUT, { recursive: true });
   const note = `${SITE.role} · noorgx.github.io`;
   await write('home', ['I build AI agents', 'and secure cloud', 'systems.'], note);
-  await write('about', ['Noor', 'CTO at Jigsol.ai'], '52 working systems across 13 areas');
+  await write('about', ['Noor', 'CTO at Jigsol.ai'], '52 projects, code on GitHub');
   await write('areas', ['52 systems,', '13 areas.'], note);
   for (const a of AREAS) await write(`area-${a}`, [loadArea(a).title], note);
   for (const p of allProjects()) await write(`work-${p.slug}`, [...p.headline], note);

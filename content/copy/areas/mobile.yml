@@ -1,6 +1,6 @@
 slug: mobile
 title: "Mobile"
-intro: "Phone apps that work with no signal and never send an action twice.\nA delivery tracker ingested 4,000 location fixes a second on one container. A booking app has 14 database tests against double booking."
+intro: "I build phone apps that keep working with no signal and never send the same action twice.\nMy delivery tracker took 4,000 location updates a second on one container. My salon booking app has 14 database tests that block double bookings."
 skills:
   - "Kotlin"
   - "Android"

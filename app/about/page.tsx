@@ -28,13 +28,12 @@ export default function About() {
           <div className="label">About</div>
           <h1 className={styles.h1}>Noor</h1>
           <p className={styles.lead}>
-            {SITE.role} since 2025, where I built JigsolOS: payroll, rotas, timesheets, pay and bill and invoicing for UK
-            businesses. 8 years building production systems, for 4 companies, including PKF (KSA) and Boyds (US, UK,
-            IE), and for 2 startups.
+            I'm Noor. I've been building production software for 8 years, for 4 companies, including PKF (KSA) and
+            Boyds (US, UK, IE), and for 2 startups. Since 2025 I've been CTO at Jigsol.ai, where I built JigsolOS: payroll,
+            rotas, timesheets, pay and bill and invoicing for UK businesses.
           </p>
           <p className={styles.lead}>
-            Every project on this site runs, has public code, 9 architecture diagrams and measured results. Showcase projects
-            are my own builds, not client work.
+            I built every project on this site myself, and the code for each one is on GitHub.
           </p>
           <div className={styles.ctas}>
             <Button href={SITE.upworkUrl}>Hire me on Upwork</Button>
@@ -59,8 +58,9 @@ export default function About() {
       <section className={styles.how}>
         <h2 className={styles.h2}>How I work</h2>
         <p className={styles.lead}>
-          Clear scope and milestones, daily updates, documented code and infrastructure, and a handover your team can run.
-          Send me your project or a short description of the problem, and I will reply with a plan and an estimate.
+          We agree the scope and milestones first. I send you an update every day, and I document the code and the
+          infrastructure so your team can run it after I hand it over. Send me your project or a short description of the
+          problem, and I'll reply with a plan and an estimate.
         </p>
       </section>
     </div>

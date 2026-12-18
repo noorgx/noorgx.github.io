@@ -12,8 +12,8 @@ export function Hero() {
           {/* Plain img: the export is unoptimized and the file is already sized. */}
           <img className={styles.portrait} src="/static/portrait.webp" alt="Noor" width={144} height={192} />
           <p>
-            CTO at Jigsol.ai. 52 working systems across 13 areas, each with public code, architecture diagrams and
-            measured results.
+            I'm Noor, CTO at Jigsol.ai, and I've been building production software for 8 years. Below are 52
+            projects I built myself, from phone agents to payment systems. The code for each one is on GitHub.
           </p>
         </div>
         <div className={styles.ctas}>

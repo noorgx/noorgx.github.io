@@ -1,6 +1,6 @@
 slug: qa-testing
 title: "QA & testing"
-intro: "Test suites that catch real bugs and say why they failed.\n18 of 18 browser tests pass on 3 browsers. A load test found the bottleneck and doubled capacity from about 420 to about 840 req/s."
+intro: "I write automated tests for websites, mobile apps and APIs, plus load tests that show where a system breaks.\nMy browser suite passes 18 of 18 tests on 3 browsers. One load test found the bottleneck and doubled capacity from about 420 to about 840 req/s."
 skills:
   - "Playwright"
   - "Cypress"

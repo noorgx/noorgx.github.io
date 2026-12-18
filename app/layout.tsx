@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swa
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: `${SITE.person}: AI agents and secure cloud systems`, template: `%s | ${SITE.person}` },
-  description: "52 working systems across 13 areas, each with public code, architecture diagrams and measured results.",
+  description: "Noor, CTO at Jigsol.ai. I build AI agents, cloud platforms, security tools, data pipelines and integrations. The code is on GitHub.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

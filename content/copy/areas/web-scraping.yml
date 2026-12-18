@@ -1,6 +1,6 @@
 slug: web-scraping
 title: "Web scraping"
-intro: "Data collection that respects its sources and survives layout changes.\nA crawler watches 50,000 products, and 174 of 174 sampled price changes matched the shop. A template scraper costs $0.0096 per 1,000 pages."
+intro: "I build scrapers and crawlers that keep working when a site changes its layout.\nMy price crawler watches 50,000 products, and 174 of 174 sampled price changes matched the shop. My template scraper costs $0.0096 per 1,000 pages."
 skills:
   - "Scrapy"
   - "Rust crawlers"

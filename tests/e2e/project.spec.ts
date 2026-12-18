@@ -14,7 +14,7 @@ test.describe("project page: integration-hub", () => {
     expect(desc).toContain("One hub between a company's systems");
   });
 
-  test("fact box has the code link, the type and how it was checked", async ({ page }) => {
+  test("fact box has the code link, the type and how I tested it", async ({ page }) => {
     const facts = page.getByRole("region", { name: "Project facts" });
     await expect(facts.getByRole("link", { name: /github\.com\/noorgx\/integration-hub/ })).toHaveAttribute(
       "href",
@@ -22,8 +22,8 @@ test.describe("project page: integration-hub", () => {
     );
     await expect(facts).toContainText("Showcase build");
     await expect(facts).toContainText("Temporal");
-    await expect(page.getByText("How it was checked")).toBeVisible();
-    await expect(page.getByText("Run locally, results in the repo")).toBeVisible();
+    await expect(page.getByText("How I tested it")).toBeVisible();
+    await expect(page.getByText("I ran it on my machine; the results are in the repo")).toBeVisible();
   });
 
   test("shows exactly the results listed in show", async ({ page }) => {
@@ -97,6 +97,6 @@ test("jigsolos is real work", async ({ page }) => {
   await expect(facts).toContainText("Real work at Jigsol.ai");
   await expect(facts).not.toContainText("Showcase build");
   await expect(facts.getByRole("link", { name: /github\.com/ })).toHaveCount(0);
-  await expect(page.getByText("Real work, public facts only")).toBeVisible();
+  await expect(page.getByText("Live product", { exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "What testing found" })).toHaveCount(0);
 });

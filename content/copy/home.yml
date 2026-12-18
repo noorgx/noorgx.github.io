@@ -1,16 +1,16 @@
 proof:
   - slug: integration-hub
     value: "5,000"
-    meaning: "payments settled exactly once, with 501 duplicate deliveries creating no work"
+    meaning: "payments, each processed once, even when 501 of the webhooks arrived twice"
   - slug: market-data-platform
     value: "12 s"
-    meaning: "for 20,000 recorded trades to land in BigQuery, duplicates dropped"
+    meaning: "for 20,000 trades to reach BigQuery, with the duplicates removed"
   - slug: azure-ai-platform
     value: "34 / 34"
-    meaning: "handbook questions answered with the exact fact, behind a per-team token budget"
+    meaning: "questions my Azure assistant answered correctly"
   - slug: cloud-posture
     value: "19 → 5"
-    meaning: "failing security checks after auto-remediation, on an AWS emulator"
+    meaning: "failing security checks after my tool fixed them (tested on an AWS emulator)"
 selected:
   - integration-hub
   - cloud-posture

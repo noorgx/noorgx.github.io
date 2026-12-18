@@ -8,7 +8,7 @@ export function JigsolBlock({ facts }: { facts: string[] }) {
         <div>
           <div className="label">Real work</div>
           <h2 id="cto-title">CTO at Jigsol.ai, 2025 to now.</h2>
-          <Link href="/work/jigsolos/" className={styles.more}>Read the JigsolOS case study</Link>
+          <Link href="/work/jigsolos/" className={styles.more}>More about JigsolOS</Link>
         </div>
         <ul>
           {facts.map((f) => (

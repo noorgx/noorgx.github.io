@@ -9,7 +9,7 @@ import { pageMeta, ogImage } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
 export const metadata = pageMeta({
-  description: "CTO at Jigsol.ai. 52 working systems across 13 areas: AI agents, cloud, security, data, integrations and more, each with public code and measured results.",
+  description: "Noor, CTO at Jigsol.ai. 52 projects I built: AI agents, cloud, security, data, integrations and more, with the code on GitHub.",
   path: "/",
   image: ogImage("home"),
 });

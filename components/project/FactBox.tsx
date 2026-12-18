@@ -3,11 +3,11 @@ import type { Project } from "@/lib/content/load";
 import styles from "./FactBox.module.css";
 
 const CHECKED: Record<Project["checkedHow"], string> = {
-  ci: "CI green on main",
-  local: "Run locally, results in the repo",
-  emulator: "Run against local stand-ins for cloud services",
-  sample: "Run on sample data",
-  "real-work": "Real work, public facts only",
+  ci: "Automated tests pass on GitHub",
+  local: "I ran it on my machine; the results are in the repo",
+  emulator: "I ran it against local stand-ins for the cloud services",
+  sample: "I ran it on sample data",
+  "real-work": "Live product",
 };
 
 export function checkedText(how: Project["checkedHow"]): string {
@@ -51,7 +51,7 @@ export function FactBox({ project, areaTitle }: { project: Project; areaTitle: s
           <dd>{real ? "Real work at Jigsol.ai" : "Showcase build"}</dd>
         </div>
         <div className={styles.row}>
-          <dt>How it was checked</dt>
+          <dt>How I tested it</dt>
           <dd>{checkedText(project.checkedHow)}</dd>
         </div>
       </dl>

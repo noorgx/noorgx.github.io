@@ -1,6 +1,6 @@
 slug: workflow-automation
 title: "Workflow automation"
-intro: "Back-office work moved off people's desks: onboarding, invoices, inboxes and portals.\nA small agency's back office took 283 requests a second with 0 errors. An n8n platform handled 139 leads a second."
+intro: "I take repetitive office work off people's desks: onboarding, invoices, inboxes and portals with no API.\nMy back-office system for an agency handled 283 requests a second with 0 errors. My n8n setup handled 139 leads a second."
 skills:
   - "n8n"
   - "Airtable"

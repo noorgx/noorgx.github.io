@@ -1,6 +1,6 @@
 slug: full-stack
 title: "Full-stack"
-intro: "Complete products, from sign-up and billing to the database rules underneath.\nA booking app took 100 simultaneous requests for one slot: 1 booked, 99 rejected. A team app held 10,000 sockets."
+intro: "I build full products: sign-up, payments, the app itself and the database rules under it.\nIn my booking app, 100 people tried to book the same slot at once: 1 got it, 99 were turned away. My team chat app held 10,000 live connections."
 skills:
   - "Next.js"
   - "Supabase"

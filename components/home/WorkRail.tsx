@@ -15,7 +15,7 @@ export function WorkRail({ panels }: { panels: RailPanel[] }) {
     <section id="work" className={styles.work} aria-labelledby="work-title">
       <div className="wrap">
         <div className="label">Selected work</div>
-        <h2 id="work-title" className={styles.h2}>Each one runs. Each one is measured.</h2>
+        <h2 id="work-title" className={styles.h2}>A few I'm proud of</h2>
       </div>
       <div className="wrap">
         <ul className={styles.rail}>
@@ -40,7 +40,7 @@ export function WorkRail({ panels }: { panels: RailPanel[] }) {
           ))}
         </ul>
         <p className={styles.hint}>
-          Scroll sideways. Each panel opens a case study: problem, what was built, results, screenshots, diagrams, code.
+          Scroll to see more.
         </p>
       </div>
     </section>

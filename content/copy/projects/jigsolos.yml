@@ -2,7 +2,7 @@ slug: jigsolos
 headline:
   - "71 servers."
   - "3 environments."
-summary: "JigsolOS is a UK business OS for payroll, rota planning, timesheets, pay & bill and invoicing. I am CTO at Jigsol.ai and led its architecture and engineering, built in-house. This is real work, not a showcase build."
+summary: "JigsolOS runs payroll, rotas, timesheets, pay & bill and invoicing for UK businesses. I'm the CTO at Jigsol.ai and lead its architecture and the engineering team."
 keyNumber:
   value: "71"
   meaning: "servers in the platform, across 3 environments: prod, staging mirror and testing"
@@ -12,17 +12,17 @@ show:
 strong: true
 draft: false
 facts:
-  - "Platform: 71 servers, 3 environments (prod, staging mirror, testing), PostgreSQL HA, autoscaling, full observability"
-  - "Built-in AI assistant (Jigsol AI)"
-  - "Team process: branching, reviews, CI, QA, releases"
-  - "Integrations (public): Xero, Sage 50, HMRC RTI (FPS/EPS), BACS, NEST, The People's Pension"
+  - "71 servers across production, staging and testing, with PostgreSQL failover, autoscaling and full monitoring"
+  - "Jigsol AI, the assistant built into the product"
+  - "I run the engineering team: code review, CI, QA and releases"
+  - "Connected to Xero, Sage 50, HMRC, BACS, NEST and The People's Pension"
   - "3 envs, separate prod and non-prod control planes"
   - "push-to-deploy, rolling restarts, health checks, auto drain on failure"
   - "PostgreSQL: sync hot standby, logical replication, read replica, PgBouncer"
   - "RabbitMQ + Celery workers with separate queues per integration"
   - "autoscaler, reconciler, rollback"
   - "Prometheus, Grafana, Loki, Tempo"
-  - "Screens (public, jigsol.ai): Pulse dashboard, AI assistant, payroll run, HMRC RTI history, weekly rota, clock-in PIN, labour cost chart, pay & bill timesheets, invoicing"
+  - "Screens on jigsol.ai: Pulse dashboard, AI assistant, payroll run, HMRC RTI history, weekly rota, clock-in PIN, labour cost chart, pay & bill timesheets, invoicing"
 data:
   title: "JigsolOS: a UK business OS for payroll, rota planning, timesheets, pay & bill and invoicing"
   stack:

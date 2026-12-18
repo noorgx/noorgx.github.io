@@ -1,6 +1,6 @@
 slug: apis-payments
 title: "APIs & payments"
-intro: "APIs and payments that never charge twice and never lose an order.\nA billing engine ran 3,413 invoices with 0 billed twice. A channel sync took 120 orders at once with 0 oversold."
+intro: "I build APIs, billing and payment flows, and the syncs between online stores and marketplaces.\nMy billing engine ran 3,413 invoices and billed nobody twice. My channel sync took 120 orders at once and oversold nothing."
 skills:
   - "Stripe"
   - "Stripe Connect"
