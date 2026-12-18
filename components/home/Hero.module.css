@@ -1,0 +1,29 @@
+.hero { position: relative; padding: clamp(36px, 7vw, 70px) 0 clamp(48px, 9vw, 90px); overflow: hidden; }
+.sun {
+  position: absolute;
+  right: calc(clamp(180px, 40vw, 560px) * -0.21);
+  top: -40px;
+  width: clamp(180px, 40vw, 560px);
+  height: clamp(180px, 40vw, 560px);
+  border-radius: 50%;
+  background: var(--yellow);
+}
+.h1 {
+  position: relative;
+  font-size: clamp(40px, 8.4vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.033em;
+  font-weight: 600;
+  max-width: 10.5em;
+  overflow-wrap: break-word;
+}
+.intro { position: relative; display: flex; align-items: center; gap: 24px; margin: 30px 0; max-width: 700px; }
+.portrait { flex: none; width: 144px; height: 144px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid var(--ink); }
+.intro p { font-size: clamp(17px, 2.2vw, 20px); line-height: 1.5; color: #333; }
+.ctas { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.stat { font-size: 13px; color: var(--soft); }
+
+@media (max-width: 560px) {
+  .portrait { width: 96px; height: 96px; }
+  .intro { gap: 16px; }
+}
