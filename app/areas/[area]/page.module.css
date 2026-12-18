@@ -1,0 +1,6 @@
+.crumbs { font-size: 13px; color: var(--soft); padding-bottom: 14px; overflow-wrap: anywhere; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.skills:global(.wrap) { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; margin-bottom: 8px; margin-inline: auto; }
+.skills li { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 14px; }
+.list:global(.wrap) { list-style: none; margin-top: 18px; margin-bottom: 50px; margin-inline: auto; }
+.list > li:last-child { border-bottom: 1px solid var(--line); }
