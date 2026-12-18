@@ -15,6 +15,7 @@
 import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const W = 1600, H = 1000;
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
@@ -137,6 +138,68 @@ for (let i = 0; i < 8; i++) {
 }
 add(new THREE.CylinderGeometry(0.2, 0.2, 0.34, 24), clay('#efe7ff'), [0, 0, 0], [Math.PI / 2, 0, 0], gear);
 
+
+
+// --- Noor as a low-poly figure: "Casual Character" by Quaternius (CC0), recolored
+// to match his photo, with a faceted beard and a white T-shirt panel added. ---
+const gltf = await new GLTFLoader().loadAsync('./model/casual.glb');
+const fig = gltf.scene;
+const COLORS = { LightBrown: '#1f2229', Skin: '#cf9e7c', Skin_Darker: '#bf8e6c', Eyebrows: '#15110e', Eye: '#2a1c14', Hair: '#15110e', LightBlue: '#2d3240', White: '#2a2e36', Red_Dark: '#2a2e36' };
+fig.traverse((o) => {
+  if (!o.isMesh) return;
+  o.castShadow = true; o.receiveShadow = true;
+  const m = o.material.clone();
+  if (COLORS[m.name]) m.color.set(COLORS[m.name]);
+  m.flatShading = true; m.roughness = 0.75; m.metalness = 0; m.needsUpdate = true;
+  o.material = m;
+});
+const mixer = new THREE.AnimationMixer(fig);
+const wave = gltf.animations.find((c) => c.name.endsWith('|Wave'));
+mixer.clipAction(wave).play();
+mixer.setTime(wave.duration * 0.35);
+fig.scale.setScalar(2.2);
+fig.position.set(0.15, 0, -0.35);
+fig.rotation.y = -0.1;
+scene.add(fig);
+fig.updateMatrixWorld(true);
+// Head bone gives where to put the beard and the T-shirt panel.
+let headBone = null, chestBone = null;
+fig.traverse((o) => { if (o.isBone && /head/i.test(o.name) && !headBone) headBone = o; if (o.isBone && /(chest|spine2|upperchest)/i.test(o.name) && !chestBone) chestBone = o; });
+
+// Faceted beard and curls, placed in world space around the head and then attached
+// to the head bone so they follow the pose.
+const S = 2.2;
+const hp = new THREE.Vector3(); headBone.getWorldPosition(hp);
+window.headPos = hp.toArray();
+const facet = (color) => new THREE.MeshStandardMaterial({ color, flatShading: true, roughness: 0.85 });
+const piece = (geo, color, offset, scale, rot = [0, 0, 0]) => {
+  const m = new THREE.Mesh(geo, facet(color));
+  m.position.set(hp.x + offset[0] * S, hp.y + offset[1] * S, hp.z + offset[2] * S);
+  m.scale.set(...scale.map((v) => v * S));
+  m.rotation.set(...rot);
+  m.castShadow = true;
+  scene.add(m);
+  headBone.attach(m);
+  return m;
+};
+const BEARD = '#1a1512';
+// Jaw and chin.
+piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [0.0, 0.035, 0.055], [0.085, 0.06, 0.07]);
+piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [-0.055, 0.06, 0.035], [0.04, 0.055, 0.055]);
+piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [0.055, 0.06, 0.035], [0.04, 0.055, 0.055]);
+// Mustache.
+piece(new THREE.IcosahedronGeometry(1, 0), BEARD, [0.0, 0.085, 0.1], [0.045, 0.012, 0.015]);
+// Curls on top and sides.
+let k = 11; const r = () => ((k = (k * 16807) % 2147483647) / 2147483647);
+for (let i = 0; i < 26; i++) {
+  const a = r() * Math.PI * 2, up = 0.17 + r() * 0.07, rad = 0.06 + r() * 0.05;
+  const z = Math.sin(a) * rad - 0.01;
+  if (z > 0.06 && up < 0.2) continue;
+  piece(new THREE.IcosahedronGeometry(1, 0), BEARD, [Math.cos(a) * rad, up, z], [0.035, 0.03, 0.035], [r(), r(), r()]);
+}
+
+window.bones = [];
+fig.traverse((o) => { if (o.isBone) window.bones.push(o.name); });
 
 renderer.render(scene, camera);
 window.rendered = true;

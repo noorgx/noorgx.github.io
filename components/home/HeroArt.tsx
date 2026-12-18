@@ -3,7 +3,7 @@ import styles from "./Hero.module.css";
 // The header illustration lives here alone, so swapping it is a one-file change.
 const ART = {
   src: "/static/hero-3d.webp",
-  alt: "3D illustration: servers, a database, a phone, a padlock and a cloud",
+  alt: "Low-poly 3D figure of Noor waving, among servers, a database, a phone, a padlock and a cloud",
   width: 1600,
   height: 1000,
 };

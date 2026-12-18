@@ -1,6 +1,6 @@
 export const SITE = {
-  name: "noorgx",
-  person: "Noor",
+  name: "Noor Zakaria",
+  person: "Noor Zakaria",
   url: "https://noorgx.github.io",
   upworkUrl: "https://www.upwork.com/freelancers/~01f85b847cdd83883a",
   githubUrl: "https://github.com/noorgx",

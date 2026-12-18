@@ -1,0 +1,2 @@
+casual.glb: "Casual Character" by Quaternius, public domain (CC0), https://poly.pizza/m/kZ3DmIoGip
+Recolored and given a beard and curls in hero-3d-scene.html; rendered to public/static/hero-3d.webp.

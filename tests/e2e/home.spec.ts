@@ -4,13 +4,13 @@ import { SITE } from "../../lib/site";
 test("hero shows the headline, portrait, buttons and the Upwork stat", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(SITE.headline);
-  const portrait = page.getByRole("img", { name: "Noor", exact: true });
+  const portrait = page.getByRole("img", { name: "Noor Zakaria", exact: true });
   await expect(portrait).toBeVisible();
   expect(await portrait.evaluate((el: HTMLImageElement) => el.complete && el.naturalWidth > 0)).toBe(true);
   const hero = page.locator("main section").first();
   await expect(hero.getByRole("link", { name: "Hire me on Upwork" })).toHaveAttribute("href", SITE.upworkUrl);
   await expect(hero.getByRole("link", { name: "See the work" })).toHaveAttribute("href", "#work");
-  await expect(page.getByRole("img", { name: "3D illustration: servers, a database, a phone, a padlock and a cloud" })).toBeVisible();
+  await expect(page.getByRole("img", { name: "Low-poly 3D figure of Noor waving, among servers, a database, a phone, a padlock and a cloud" })).toBeVisible();
   await expect(hero.getByText(SITE.upworkStat)).toBeVisible();
   await expect(hero.getByText("I built myself, from phone agents to payment systems", { exact: false })).toBeVisible();
 });

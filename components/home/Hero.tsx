@@ -12,7 +12,7 @@ export function Hero() {
           <h1 className={styles.h1}>{SITE.headline}</h1>
           <div className={styles.intro}>
             {/* Plain img: the export is unoptimized and the file is already sized. */}
-            <img className={styles.portrait} src="/static/portrait.webp" alt="Noor" width={144} height={192} />
+            <img className={styles.portrait} src="/static/portrait.webp" alt="Noor Zakaria" width={144} height={192} />
             <p>
               I'm Noor, CTO at Jigsol.ai, and I've been building production software for 8 years. Below are 52
               projects I built myself, from phone agents to payment systems. The code for each one is on GitHub.

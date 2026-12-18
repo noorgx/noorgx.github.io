@@ -27,10 +27,10 @@ export default function About() {
       <Sky />
       <header className={`wrap ${article.top}`}>
         <div className="label">About</div>
-        <h1 className={article.h1}>Noor</h1>
+        <h1 className={article.h1}>Noor Zakaria</h1>
       </header>
       <article className={article.column}>
-        <img src="/static/portrait.webp" alt="Noor" width={240} height={320} className={styles.photo} />
+        <img src="/static/portrait.webp" alt="Noor Zakaria" width={240} height={320} className={styles.photo} />
         <p>
           I'm Noor. I've been building production software for 8 years, for 4 companies, including PKF (KSA) and
           Boyds (US, UK, IE), and for 2 startups. Since 2025 I've been CTO at Jigsol.ai, where I built JigsolOS: payroll,
