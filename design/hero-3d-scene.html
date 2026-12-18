@@ -166,7 +166,7 @@ fig.updateMatrixWorld(true);
 let headBone = null, chestBone = null;
 fig.traverse((o) => { if (o.isBone && /head/i.test(o.name) && !headBone) headBone = o; if (o.isBone && /(chest|spine2|upperchest)/i.test(o.name) && !chestBone) chestBone = o; });
 
-// Faceted beard and curls, placed in world space around the head and then attached
+// Faceted curls, placed in world space around the head and then attached
 // to the head bone so they follow the pose.
 const S = 2.2;
 const hp = new THREE.Vector3(); headBone.getWorldPosition(hp);
@@ -183,12 +183,6 @@ const piece = (geo, color, offset, scale, rot = [0, 0, 0]) => {
   return m;
 };
 const BEARD = '#1a1512';
-// Jaw and chin.
-piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [0.0, 0.035, 0.055], [0.085, 0.06, 0.07]);
-piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [-0.055, 0.06, 0.035], [0.04, 0.055, 0.055]);
-piece(new THREE.IcosahedronGeometry(1, 1), BEARD, [0.055, 0.06, 0.035], [0.04, 0.055, 0.055]);
-// Mustache.
-piece(new THREE.IcosahedronGeometry(1, 0), BEARD, [0.0, 0.085, 0.1], [0.045, 0.012, 0.015]);
 // Curls on top and sides.
 let k = 11; const r = () => ((k = (k * 16807) % 2147483647) / 2147483647);
 for (let i = 0; i < 26; i++) {
