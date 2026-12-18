@@ -1,0 +1,91 @@
+<mxfile host="drawio">
+  <diagram id="jigsol-hl" name="JigsolOS: high-level architecture">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="JigsolOS: high-level architecture (public facts only)" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="700" height="40" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="users" value="UK businesses&lt;br&gt;managers and staff" style="shape=mxgraph.c4.person2;whiteSpace=wrap;html=1;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="330" width="160" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="prod" value="Production (separate control plane from staging mirror and testing)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=none;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontSize=12;fontStyle=1;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="290" y="90" width="760" height="720" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="lb" value="Load balancer&lt;br&gt;health checks, rolling restarts" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#232F3E;fillColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=11;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.application_load_balancer;" vertex="1" parent="1">
+          <mxGeometry x="340" y="370" width="60" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="app" value="&lt;b&gt;JigsolOS app + API&lt;/b&gt;&lt;br&gt;Python&lt;br&gt;payroll, rota, timesheets,&lt;br&gt;pay &amp;amp; bill, invoicing,&lt;br&gt;Jigsol AI assistant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="340" width="190" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="mq" value="RabbitMQ&lt;br&gt;one queue per integration" style="shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.mq;sketch=0;outlineConnect=0;fontColor=#232F3E;strokeColor=#ffffff;fillColor=#E7157B;labelPosition=right;verticalLabelPosition=middle;verticalAlign=middle;align=left;spacingLeft=6;html=1;fontSize=11;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="535" y="560" width="60" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="workers" value="&lt;b&gt;Celery workers&lt;/b&gt;&lt;br&gt;autoscaled, retries,&lt;br&gt;reconciler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="690" width="190" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="pgb" value="PgBouncer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="370" width="100" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="pg" value="&lt;b&gt;PostgreSQL HA&lt;/b&gt;&lt;br&gt;primary + synchronous hot standby&lt;br&gt;+ read replica, logical replication" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="880" y="335" width="150" height="130" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="obs" value="&lt;b&gt;Observability&lt;/b&gt;&lt;br&gt;Prometheus, Grafana,&lt;br&gt;Loki, Tempo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="160" width="190" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="deploy" value="&lt;b&gt;Delivery&lt;/b&gt;&lt;br&gt;push to deploy, rolling restarts,&lt;br&gt;auto drain on failure, rollback" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="160" width="190" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ext" value="&lt;b&gt;Public integrations&lt;/b&gt;&lt;br&gt;Xero&lt;br&gt;Sage 50&lt;br&gt;HMRC RTI (FPS, EPS)&lt;br&gt;BACS&lt;br&gt;NEST&lt;br&gt;The People's Pension" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="610" width="200" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="HTTPS" style="endArrow=classic;html=1;rounded=0;fontSize=10;" edge="1" parent="1" source="users" target="lb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="lb" target="app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="SQL" style="endArrow=classic;html=1;rounded=0;fontSize=10;" edge="1" parent="1" source="app" target="pgb">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="pgb" target="pg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="jobs" style="endArrow=classic;html=1;rounded=0;fontSize=10;" edge="1" parent="1" source="app" target="mq">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" source="mq" target="workers">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="sync, submissions, payments" style="endArrow=classic;html=1;rounded=0;fontSize=10;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" edge="1" parent="1" source="workers" target="ext">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="read, write" style="endArrow=classic;html=1;rounded=0;fontSize=10;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="workers" target="pgb">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="790" y="710"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="metrics, logs, traces" style="endArrow=classic;html=1;rounded=0;dashed=1;fontSize=10;" edge="1" parent="1" source="app" target="obs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="releases" style="endArrow=classic;html=1;rounded=0;dashed=1;fontSize=10;" edge="1" parent="1" source="deploy" target="app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
