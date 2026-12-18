@@ -1,0 +1,314 @@
+[
+  {
+    "id": "S2",
+    "slug": "shopify-theme-performance-cro",
+    "repo": "shopify-theme-performance-cro",
+    "area": "shopify-ecommerce"
+  },
+  {
+    "id": "W3",
+    "slug": "agency-ops-os",
+    "repo": "agency-ops-os",
+    "area": "workflow-automation"
+  },
+  {
+    "id": "WS3",
+    "slug": "b2b-lead-list-builder",
+    "repo": "b2b-lead-list-builder",
+    "area": "web-scraping"
+  },
+  {
+    "id": "B3",
+    "slug": "marketing-attribution-stack",
+    "repo": "marketing-attribution-stack",
+    "area": "data-engineering"
+  },
+  {
+    "id": "F3",
+    "slug": "wholesale-order-system",
+    "repo": "wholesale-order-system",
+    "area": "full-stack"
+  },
+  {
+    "id": "M2",
+    "slug": "receipt-budget-app",
+    "repo": "receipt-budget-app",
+    "area": "mobile"
+  },
+  {
+    "id": "Q1",
+    "slug": "saleor-e2e-framework",
+    "repo": "saleor-e2e-framework",
+    "area": "qa-testing"
+  },
+  {
+    "id": "ML3",
+    "slug": "ecommerce-ml-insights",
+    "repo": "ecommerce-ml-insights",
+    "area": "machine-learning"
+  },
+  {
+    "id": "S3",
+    "slug": "commerce-migration-kit",
+    "repo": "commerce-migration-kit",
+    "area": "shopify-ecommerce"
+  },
+  {
+    "id": "Q3",
+    "slug": "petclinic-api-contracts",
+    "repo": "petclinic-api-contracts",
+    "area": "qa-testing"
+  },
+  {
+    "id": "Q4",
+    "slug": "mattermost-load-lab",
+    "repo": "mattermost-load-lab",
+    "area": "qa-testing"
+  },
+  {
+    "id": "W4",
+    "slug": "portal-rpa-bots",
+    "repo": "portal-rpa-bots",
+    "area": "workflow-automation"
+  },
+  {
+    "id": "W2",
+    "slug": "ai-ops-inbox",
+    "repo": "ai-ops-inbox",
+    "area": "workflow-automation"
+  },
+  {
+    "id": "F2",
+    "slug": "supabase-booking",
+    "repo": "supabase-booking",
+    "area": "full-stack"
+  },
+  {
+    "id": "M1",
+    "slug": "flutter-salon-booking",
+    "repo": "flutter-salon-booking",
+    "area": "mobile"
+  },
+  {
+    "id": "WS4",
+    "slug": "property-data-api",
+    "repo": "property-data-api",
+    "area": "web-scraping"
+  },
+  {
+    "id": "B4",
+    "slug": "fabric-exec-suite",
+    "repo": "fabric-exec-suite",
+    "area": "data-engineering"
+  },
+  {
+    "id": "W1",
+    "slug": "n8n-production-platform",
+    "repo": "n8n-production-platform",
+    "area": "workflow-automation"
+  },
+  {
+    "id": "S4",
+    "slug": "warehouse-shipping-automation",
+    "repo": "warehouse-shipping-automation",
+    "area": "shopify-ecommerce"
+  },
+  {
+    "id": "ML2",
+    "slug": "defect-inspection",
+    "repo": "defect-inspection",
+    "area": "machine-learning"
+  },
+  {
+    "id": "M4",
+    "slug": "delivery-tracking",
+    "repo": "delivery-tracking",
+    "area": "mobile"
+  },
+  {
+    "id": "AI2",
+    "slug": "support-rag",
+    "repo": "support-rag",
+    "area": "ai-agents"
+  },
+  {
+    "id": "B1",
+    "slug": "modern-data-stack",
+    "repo": "modern-data-stack",
+    "area": "data-engineering"
+  },
+  {
+    "id": "I3",
+    "slug": "commerce-channel-sync",
+    "repo": "commerce-channel-sync",
+    "area": "apis-payments"
+  },
+  {
+    "id": "I1",
+    "slug": "marketplace-payments",
+    "repo": "marketplace-payments",
+    "area": "apis-payments"
+  },
+  {
+    "id": "Q2",
+    "slug": "mobile-browser-lab",
+    "repo": "mobile-browser-lab",
+    "area": "qa-testing"
+  },
+  {
+    "id": "S1",
+    "slug": "b2b-pricing-bundles",
+    "repo": "b2b-pricing-bundles",
+    "area": "shopify-ecommerce"
+  },
+  {
+    "id": "AI3",
+    "slug": "sales-research-agents",
+    "repo": "sales-research-agents",
+    "area": "ai-agents"
+  },
+  {
+    "id": "F1",
+    "slug": "trustanswers",
+    "repo": "trustanswers",
+    "area": "full-stack"
+  },
+  {
+    "id": "D3",
+    "slug": "market-data-platform",
+    "repo": "market-data-platform",
+    "area": "cloud-devops"
+  },
+  {
+    "id": "WS2",
+    "slug": "template-scraper",
+    "repo": "template-scraper",
+    "area": "web-scraping"
+  },
+  {
+    "id": "D5",
+    "slug": "document-intake",
+    "repo": "document-intake",
+    "area": "cloud-devops"
+  },
+  {
+    "id": "WS1",
+    "slug": "price-monitor",
+    "repo": "price-monitor",
+    "area": "web-scraping"
+  },
+  {
+    "id": "I2",
+    "slug": "billing-engine",
+    "repo": "billing-engine",
+    "area": "apis-payments"
+  },
+  {
+    "id": "D2",
+    "slug": "azure-ai-platform",
+    "repo": "azure-ai-platform",
+    "area": "cloud-devops"
+  },
+  {
+    "id": "I4",
+    "slug": "developer-api-platform",
+    "repo": "developer-api-platform",
+    "area": "apis-payments"
+  },
+  {
+    "id": "AI1",
+    "slug": "voice-receptionist",
+    "repo": "voice-receptionist",
+    "area": "ai-agents"
+  },
+  {
+    "id": "F4",
+    "slug": "team-collab",
+    "repo": "team-collab",
+    "area": "full-stack"
+  },
+  {
+    "id": "AI4",
+    "slug": "team-kit",
+    "repo": "team-kit",
+    "area": "ai-agents"
+  },
+  {
+    "id": "C4",
+    "slug": "zero-trust-lab",
+    "repo": "zero-trust-lab",
+    "area": "cybersecurity"
+  },
+  {
+    "id": "A2",
+    "slug": "agent-platform",
+    "repo": "agent-platform",
+    "area": "architecture"
+  },
+  {
+    "id": "B2",
+    "slug": "taxi-lakehouse",
+    "repo": "taxi-lakehouse",
+    "area": "data-engineering"
+  },
+  {
+    "id": "A4",
+    "slug": "integration-hub",
+    "repo": "integration-hub",
+    "area": "architecture"
+  },
+  {
+    "id": "C2",
+    "slug": "cloud-posture",
+    "repo": "cloud-posture",
+    "area": "cybersecurity"
+  },
+  {
+    "id": "ML1",
+    "slug": "video-analytics",
+    "repo": "video-analytics",
+    "area": "machine-learning"
+  },
+  {
+    "id": "A3",
+    "slug": "legacy-modernization",
+    "repo": "legacy-modernization",
+    "area": "architecture"
+  },
+  {
+    "id": "D4",
+    "slug": "fleet-ops",
+    "repo": "fleet-ops",
+    "area": "cloud-devops"
+  },
+  {
+    "id": "C1",
+    "slug": "attack-surface",
+    "repo": "attack-surface",
+    "area": "cybersecurity"
+  },
+  {
+    "id": "A1",
+    "slug": "saas-platform",
+    "repo": "saas-platform",
+    "area": "architecture"
+  },
+  {
+    "id": "C3",
+    "slug": "soc-platform",
+    "repo": "soc-platform",
+    "area": "cybersecurity"
+  },
+  {
+    "id": "ML4",
+    "slug": "mlops-platform",
+    "repo": "mlops-platform",
+    "area": "machine-learning"
+  },
+  {
+    "id": "D1",
+    "slug": "idp-platform",
+    "repo": "idp-platform",
+    "area": "cloud-devops"
+  }
+]
