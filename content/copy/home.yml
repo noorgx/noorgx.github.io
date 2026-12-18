@@ -1,0 +1,19 @@
+proof:
+  - slug: integration-hub
+    value: "5,000"
+    meaning: "payments settled exactly once, with 501 duplicate deliveries creating no work"
+  - slug: market-data-platform
+    value: "12 s"
+    meaning: "for 20,000 recorded trades to land in BigQuery, duplicates dropped"
+  - slug: azure-ai-platform
+    value: "34 / 34"
+    meaning: "handbook questions answered with the exact fact, behind a per-team token budget"
+  - slug: cloud-posture
+    value: "19 → 5"
+    meaning: "failing security checks after auto-remediation, on an AWS emulator"
+selected:
+  - integration-hub
+  - cloud-posture
+  - billing-engine
+  - price-monitor
+  - defect-inspection
