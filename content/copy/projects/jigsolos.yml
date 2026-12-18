@@ -1,0 +1,67 @@
+slug: jigsolos
+headline:
+  - "71 servers."
+  - "3 environments."
+summary: "JigsolOS is a UK business OS for payroll, rota planning, timesheets, pay & bill and invoicing. I am CTO at Jigsol.ai and led its architecture and engineering, built in-house. This is real work, not a showcase build."
+keyNumber:
+  value: "71"
+  meaning: "servers in the platform, across 3 environments: prod, staging mirror and testing"
+show:
+  - "Servers"
+  - "Environments"
+strong: true
+draft: true
+facts:
+  - "Platform: 71 servers, 3 environments (prod, staging mirror, testing), PostgreSQL HA, autoscaling, full observability"
+  - "Built-in AI assistant (Jigsol AI)"
+  - "Team process: branching, reviews, CI, QA, releases"
+  - "Integrations (public): Xero, Sage 50, HMRC RTI (FPS/EPS), BACS, NEST, The People's Pension"
+  - "3 envs, separate prod and non-prod control planes"
+  - "push-to-deploy, rolling restarts, health checks, auto drain on failure"
+  - "PostgreSQL: sync hot standby, logical replication, read replica, PgBouncer"
+  - "RabbitMQ + Celery workers with separate queues per integration"
+  - "autoscaler, reconciler, rollback"
+  - "Prometheus, Grafana, Loki, Tempo"
+  - "Screens (public, jigsol.ai): Pulse dashboard, AI assistant, payroll run, HMRC RTI history, weekly rota, clock-in PIN, labour cost chart, pay & bill timesheets, invoicing"
+data:
+  title: "JigsolOS: a UK business OS for payroll, rota planning, timesheets, pay & bill and invoicing"
+  stack:
+    - "Python"
+    - "PostgreSQL"
+    - "RabbitMQ"
+    - "Celery"
+    - "Prometheus"
+    - "Grafana"
+  results:
+    - label: "Servers"
+      value: "71"
+      source: "Platform: 71 servers, 3 environments (prod, staging mirror, testing), PostgreSQL HA, autoscaling, full observability"
+    - label: "Environments"
+      value: "3"
+      source: "3 envs, separate prod and non-prod control planes"
+  findings: []
+  shots:
+    - src: "/static/jigsolos/home.webp"
+      thumb: "/static/jigsolos/home.webp"
+      caption: "jigsol.ai home"
+      w: 1440
+      h: 900
+    - src: "/static/jigsolos/payroll.webp"
+      thumb: "/static/jigsolos/payroll.webp"
+      caption: "Payroll feature page"
+      w: 1440
+      h: 900
+    - src: "/static/jigsolos/rota.webp"
+      thumb: "/static/jigsolos/rota.webp"
+      caption: "Rota planning feature page"
+      w: 1440
+      h: 900
+    - src: "/static/jigsolos/paybill.webp"
+      thumb: "/static/jigsolos/paybill.webp"
+      caption: "Pay & Bill feature page"
+      w: 1440
+      h: 900
+  diagrams:
+    - slot: 1
+      title: "High-level architecture"
+      src: "/static/jigsolos/architecture.webp"
